@@ -1,0 +1,218 @@
+anio,pais_sede,equipo,segundos
+2017,Australia,Williams,2.34
+2017,China,Ferrari,2.42
+2017,Baréin,Williams,2.34
+2017,Rusia,Red Bull Racing,2.33
+2017,España,Red Bull Racing,2.23
+2017,Mónaco,Red Bull Racing,2.6
+2017,Canadá,Williams,2.17
+2017,Azerbaiyán,Ferrari,2.62
+2017,Austria,Williams,2.18
+2017,Gran Bretaña,Williams,2.02
+2017,Hungría,Williams,2.29
+2017,Bélgica,Mercedes,2.35
+2017,Italia,Mercedes,2.15
+2017,Singapur,Mercedes,2.27
+2017,Malasia,Red Bull Racing,2.21
+2017,Japón,Red Bull Racing,2.29
+2017,Estados Unidos,Mercedes,2.15
+2017,México,Mercedes,2.19
+2017,Brasil,Williams,2.1
+2017,Emiratos Árabes Unidos,Red Bull Racing,2.15
+2018,Australia,Red Bull Racing,2.15
+2018,Baréin,Ferrari,2.24
+2018,China,Mercedes,2.15
+2018,Azerbaiyán,Williams,2.18
+2018,España,Red Bull Racing,2.26
+2018,Mónaco,Sauber,2.21
+2018,Canadá,Sauber,2.37
+2018,Francia,Sauber,2.32
+2018,Austria,Red Bull Racing,2.18
+2018,Gran Bretaña,Red Bull Racing,2.26
+2018,Alemania,Ferrari,2.09
+2018,Hungría,Williams,2.1
+2018,Bélgica,Ferrari,2.29
+2018,Italia,Ferrari,2.2
+2018,Singapur,Williams,2.2
+2018,Rusia,Williams,2.36
+2018,Japón,Ferrari,2.24
+2018,Estados Unidos,Mercedes,2.28
+2018,México,Ferrari,2.15
+2018,Brasil,Ferrari,1.97
+2018,Emiratos Árabes Unidos,Red Bull Racing,2.08
+2019,Australia,Red Bull Racing,2.19
+2019,Baréin,Red Bull Racing,2.17
+2019,China,Red Bull Racing,2.15
+2019,Azerbaiyán,Ferrari,2.27
+2019,España,McLaren,2.07
+2019,Mónaco,Williams,2.07
+2019,Canadá,Williams,2.0
+2019,Francia,Williams,1.97
+2019,Austria,Williams,2.02
+2019,Gran Bretaña,Red Bull Racing,1.91
+2019,Alemania,Red Bull Racing,1.88
+2019,Hungría,Williams,2.19
+2019,Bélgica,Williams,2.02
+2019,Italia,Williams,2.15
+2019,Singapur,Williams,2.24
+2019,Rusia,McLaren,2.24
+2019,Japón,Williams,2.27
+2019,México,Red Bull Racing,1.93
+2019,Estados Unidos,Red Bull Racing,2.02
+2019,Brasil,Red Bull Racing,1.82
+2019,Emiratos Árabes Unidos,Red Bull Racing,2.06
+2020,Austria,Red Bull Racing,2.35
+2020,Austria,Red Bull Racing,1.95
+2020,Hungría,Red Bull Racing,2.04
+2020,Gran Bretaña,Mercedes,2.38
+2020,Gran Bretaña,Alfa Romeo,2.38
+2020,Gran Bretaña,Red Bull Racing,2.03
+2020,España,Red Bull Racing,1.9
+2020,Bélgica,Williams,2.37
+2020,Italia,Alfa Romeo,2.43
+2020,Italia,Red Bull Racing,2.02
+2020,Rusia,Red Bull Racing,1.86
+2020,Alemania,Red Bull Racing,1.92
+2020,Portugal,Red Bull Racing,1.86
+2020,Italia,Red Bull Racing,1.93
+2020,Turquía,Red Bull Racing,2.03
+2020,Baréin,Red Bull Racing,2.16
+2020,Baréin,Williams,2.16
+2020,Baréin,Red Bull Racing,1.9
+2020,Emiratos Árabes Unidos,Red Bull Racing,2.36
+2021,Baréin,Red Bull Racing,1.93
+2021,Italia,Mercedes,2.24
+2021,Portugal,Red Bull Racing,1.98
+2021,España,Aston Martin,2.16
+2021,Mónaco,Red Bull Racing,2.02
+2021,Azerbaiyán,Red Bull Racing,1.98
+2021,Francia,Red Bull Racing,2.04
+2021,Austria,Red Bull Racing,2.09
+2021,Austria,Red Bull Racing,2.17
+2021,Gran Bretaña,Williams,2.1
+2021,Hungría,Red Bull Racing,1.88
+2021,Países Bajos,Red Bull Racing,2.15
+2021,Italia,McLaren,2.4
+2021,Rusia,Mercedes,2.45
+2021,Turquía,Red Bull Racing,2.15
+2021,Estados Unidos,Ferrari,2.24
+2021,México,Williams,2.17
+2021,Brasil,Ferrari,2.21
+2021,Catar,Red Bull Racing,2.19
+2021,Arabia Saudí,Red Bull Racing,2.2
+2021,Emiratos Árabes Unidos,Red Bull Racing,2.12
+2022,Baréin,McLaren,2.31
+2022,Arabia Saudí,McLaren,2.41
+2022,Australia,Red Bull Racing,2.27
+2022,Italia,McLaren,2.27
+2022,Estados Unidos,Red Bull Racing,2.33
+2022,España,Ferrari,2.23
+2022,Mónaco,Red Bull Racing,2.3
+2022,Azerbaiyán,Alpine,2.74
+2022,Canadá,Williams,2.38
+2022,Gran Bretaña,Alpine,2.43
+2022,Austria,McLaren,2.25
+2022,Francia,Red Bull Racing,2.44
+2022,Hungría,Red Bull Racing,2.19
+2022,Bélgica,Alpine,2.22
+2022,Países Bajos,Red Bull Racing,2.09
+2022,Italia,Red Bull Racing,2.1
+2022,Singapur,Red Bull Racing,2.46
+2022,Japón,AlphaTauri,2.45
+2022,Estados Unidos,Red Bull Racing,2.13
+2022,México,McLaren,1.98
+2022,Brasil,Red Bull Racing,2.04
+2022,Emiratos Árabes Unidos,McLaren,2.32
+2023,Baréin,Ferrari,2.22
+2023,Arabia Saudí,Ferrari,2.1
+2023,Australia,Red Bull Racing,2.11
+2023,Azerbaiyán,Red Bull Racing,2.3
+2023,Estados Unidos,Ferrari,2.21
+2023,Mónaco,Red Bull Racing,2.15
+2023,España,Red Bull Racing,2.07
+2023,Canadá,Red Bull Racing,2.23
+2023,Austria,McLaren,2.1
+2023,Gran Bretaña,McLaren,2.23
+2023,Hungría,Red Bull Racing,1.98
+2023,Bélgica,Ferrari,2.19
+2023,Países Bajos,Red Bull Racing,2.01
+2023,Italia,McLaren,2.13
+2023,Singapur,Red Bull Racing,2.32
+2023,Japón,Ferrari,2.23
+2023,Catar,McLaren,1.8
+2023,Estados Unidos,McLaren,2.07
+2023,México,Ferrari,2.35
+2023,Brasil,Red Bull Racing,2.22
+2023,Estados Unidos,McLaren,1.99
+2023,Emiratos Árabes Unidos,Ferrari,2.16
+2024,Baréin,Ferrari,2.23
+2024,Arabia Saudí,Red Bull Racing,2.44
+2024,Australia,Red Bull Racing,2.1
+2024,Japón,Red Bull Racing,2.08
+2024,China,Red Bull Racing,1.9
+2024,Estados Unidos,Ferrari,1.94
+2024,Italia,Red Bull Racing,2.09
+2024,Mónaco,Red Bull Racing,2.1
+2024,Canadá,Ferrari,2.21
+2024,España,Red Bull Racing,1.92
+2024,Austria,Ferrari,1.95
+2024,Gran Bretaña,Red Bull Racing,1.99
+2024,Hungría,RB,2.01
+2024,Bélgica,McLaren,2.05
+2024,Países Bajos,RB,2.18
+2024,Italia,Alpine,2.01
+2024,Azerbaiyán,Kick Sauber,2.32
+2024,Singapur,McLaren,2.11
+2024,Estados Unidos,McLaren,2.21
+2024,México,McLaren,1.9
+2024,Brasil,Kick Sauber,2.52
+2024,Estados Unidos,Red Bull Racing,2.09
+2024,Catar,Red Bull Racing,2.29
+2024,Emiratos Árabes Unidos,McLaren,2.08
+2025,Australia,Ferrari,2.32
+2025,China,Ferrari,2.05
+2025,Japón,Ferrari,2.18
+2025,Baréin,Ferrari,2.16
+2025,Arabia Saudí,Ferrari,2.0
+2025,Estados Unidos,Kick Sauber,2.24
+2025,Italia,Ferrari,2.04
+2025,Mónaco,Ferrari,2.0
+2025,España,Kick Sauber,2.13
+2025,Canadá,Ferrari,2.08
+2025,Austria,McLaren,2.1
+2025,Gran Bretaña,Red Bull Racing,2.06
+2025,Bélgica,Red Bull Racing,2.17
+2025,Hungría,McLaren,1.94
+2025,Países Bajos,Ferrari,2.1
+2025,Italia,McLaren,1.91
+2025,Azerbaiyán,Red Bull Racing,2.14
+2025,Singapur,Red Bull Racing,2.05
+2025,Estados Unidos,Racing Bulls,2.18
+2025,México,McLaren,2.1
+2025,Brasil,Red Bull Racing,1.95
+2025,Estados Unidos,Red Bull Racing,1.99
+2025,Catar,McLaren,2.08
+2025,Emiratos Árabes Unidos,Ferrari,2.0
+2026,Australia,Mercedes,2.17
+2026,China,Ferrari,2.29
+2026,Japón,Ferrari,2.0
+2026,Estados Unidos,Racing Bulls,2.08
+2026,Canadá,Racing Bulls,2.2
+2026,Mónaco,Mercedes,2.17
+2026,España,McLaren,2.13
+2026,Austria,Racing Bulls,2.03
+2026,Gran Bretaña,Mercedes,2.18
+2026,Bélgica,Ferrari,2.3
+2026,Hungría,Racing Bulls,1.99
+2026,Países Bajos,Audi,2.3
+2026,Italia,Audi,2.44
+2026,España,Mercedes,2.14
+2026,Azerbaiyán,Mercedes,2.33
+2026,Baréin,Red Bull Racing,2.09
+2026,Singapur,Red Bull Racing,2.2
+2026,Estados Unidos,McLaren,2.11
+2026,México,Williams,2.11
+2026,Brasil,Audi,2.13
+2026,Estados Unidos,Racing Bulls,2.27
+2026,Catar,Racing Bulls,1.91
+2026,Emiratos Árabes Unidos,Williams,1.95

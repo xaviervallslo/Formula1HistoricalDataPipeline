@@ -1,0 +1,1682 @@
+anio,posicion,piloto,equipo,puntos
+1950,1,Nino Farina,Alfa Romeo,30.0
+1950,2,Juan Manuel Fangio,Alfa Romeo,27.0
+1950,3,Luigi Fagioli,Alfa Romeo,24.0
+1950,4,Louis Rosier,Talbot-Lago,13.0
+1950,5,Alberto Ascari,Sin equipo,11.0
+1950,6,Johnnie Parsons,Kurtis Kraft Offenhauser,9.0
+1950,7,Bill Holland,Deidt Offenhauser,6.0
+1950,8,Prince Bira,Maserati,5.0
+1950,9,Reg Parnell,Maserati,4.0
+1950,9,Louis Chiron,Maserati,4.0
+1950,9,Mauri Rose,Deidt Offenhauser,4.0
+1950,9,Peter Whitehead,Ferrari,4.0
+1950,13,Yves Giraud-Cabantous,Talbot-Lago,3.0
+1950,13,Raymond Sommer,Talbot-Lago,3.0
+1950,13,Cecil Green,Kurtis Kraft Offenhauser,3.0
+1950,13,Robert Manzon,Simca-Gordini,3.0
+1950,13,Dorino Serafini,Sin equipo,3.0
+1950,13,Philippe Etancelin,Sin equipo,3.0
+1950,19,Felice Bonetto,Milano Speluzzi,2.0
+1950,20,Tony Bettenhausen,Deidt Offenhauser,1.0
+1950,20,Joie Chitwood,Kurtis Kraft Offenhauser,1.0
+1950,20,Eugene Chaboud,Sin equipo,1.0
+1951,1,Juan Manuel Fangio,Alfa Romeo,31.0
+1951,2,Alberto Ascari,Ferrari,25.0
+1951,3,Jose Froilan Gonzalez,Sin equipo,24.0
+1951,4,Nino Farina,Alfa Romeo,19.0
+1951,5,Luigi Villoresi,Ferrari,15.0
+1951,6,Piero Taruffi,Ferrari,10.0
+1951,7,Lee Wallard,Kurtis Kraft Offenhauser,9.0
+1951,8,Felice Bonetto,Alfa Romeo,7.0
+1951,9,Mike Nazaruk,Kurtis Kraft Offenhauser,6.0
+1951,10,Reg Parnell,BRM,5.0
+1951,11,Luigi Fagioli,Alfa Romeo,4.0
+1951,12,Consalvo Sanesi,Alfa Romeo,3.0
+1951,12,Andy Linden,Sherman Offenhauser,3.0
+1951,12,Louis Rosier,Sin equipo,3.0
+1951,15,Toulo de Graffenried,Alfa Romeo,2.0
+1951,15,Manny Ayulo,Kurtis Kraft Offenhauser,2.0
+1951,15,Bobby Ball,Schroeder Offenhauser,2.0
+1951,15,Jack McGrath,Kurtis Kraft Offenhauser,2.0
+1951,15,Yves Giraud-Cabantous,Sin equipo,2.0
+1952,1,Alberto Ascari,Ferrari,36.0
+1952,2,Nino Farina,Ferrari,24.0
+1952,3,Piero Taruffi,Ferrari,22.0
+1952,4,Rudi Fischer,Ferrari,10.0
+1952,4,Mike Hawthorn,Cooper Bristol,10.0
+1952,6,Robert Manzon,Gordini,9.0
+1952,7,Troy Ruttman,Kuzma Offenhauser,8.0
+1952,7,Luigi Villoresi,Ferrari,8.0
+1952,9,Jose Froilan Gonzalez,Maserati,6.5
+1952,10,Jim Rathmann,Kurtis Kraft Offenhauser,6.0
+1952,10,Jean Behra,Gordini,6.0
+1952,12,Sam Hanks,Kurtis Kraft Offenhauser,4.0
+1952,13,Ken Wharton,Sin equipo,3.0
+1952,13,Duane Carter,Lesovsky Offenhauser,3.0
+1952,13,Dennis Poore,Connaught Lea Francis,3.0
+1952,16,Alan Brown,Cooper Bristol,2.0
+1952,16,Art Cross,Kurtis Kraft Offenhauser,2.0
+1952,16,Paul Frere,Simca-Gordini,2.0
+1952,16,Maurice Trintignant,Gordini,2.0
+1952,16,Eric Thompson,Connaught Lea Francis,2.0
+1952,16,Felice Bonetto,Maserati,2.0
+1952,22,Bill Vukovich,Kurtis Kraft Offenhauser,1.0
+1953,1,Alberto Ascari,Ferrari,34.5
+1953,2,Juan Manuel Fangio,Maserati,27.5
+1953,3,Nino Farina,Ferrari,26.0
+1953,4,Mike Hawthorn,Ferrari,19.0
+1953,5,Luigi Villoresi,Ferrari,17.0
+1953,6,Jose Froilan Gonzalez,Maserati,13.5
+1953,7,Bill Vukovich,Kurtis Kraft Offenhauser,9.0
+1953,8,Toulo de Graffenried,Maserati,7.0
+1953,9,Felice Bonetto,Maserati,6.5
+1953,10,Art Cross,Kurtis Kraft Offenhauser,6.0
+1953,11,Onofre Marimon,Maserati,4.0
+1953,11,Maurice Trintignant,Gordini,4.0
+1953,13,Oscar Alfredo Galvez,Maserati,2.0
+1953,13,Sam Hanks,Kurtis Kraft Offenhauser,2.0
+1953,13,Duane Carter,Kurtis Kraft Offenhauser,2.0
+1953,13,Jack McGrath,Kurtis Kraft Offenhauser,2.0
+1953,13,Hermann Lang,Maserati,2.0
+1953,18,Fred Agabashian,Kurtis Kraft Offenhauser,1.5
+1953,18,Paul Russo,Kurtis Kraft Offenhauser,1.5
+1954,1,Juan Manuel Fangio,Mercedes-Benz,42.0
+1954,2,Jose Froilan Gonzalez,Ferrari,25.1
+1954,3,Mike Hawthorn,Ferrari,24.6
+1954,4,Maurice Trintignant,Ferrari,17.0
+1954,5,Karl Kling,Mercedes-Benz,12.0
+1954,6,Bill Vukovich,Kurtis Kraft Offenhauser,8.0
+1954,6,Hans Herrmann,Mercedes-Benz,8.0
+1954,8,Nino Farina,Ferrari,6.0
+1954,8,Jimmy Bryan,Kuzma Offenhauser,6.0
+1954,8,Luigi Musso,Maserati,6.0
+1954,8,Roberto Mieres,Maserati,6.0
+1954,12,Jack McGrath,Kurtis Kraft Offenhauser,5.0
+1954,13,Stirling Moss,Maserati,4.1
+1954,13,Onofre Marimon,Maserati,4.1
+1954,15,Robert Manzon,Ferrari,4.0
+1954,15,Sergio Mantovani,Maserati,4.0
+1954,17,Prince Bira,Maserati,3.0
+1954,18,Elie Bayol,Gordini,2.0
+1954,18,Mike Nazaruk,Kurtis Kraft Offenhauser,2.0
+1954,18,Andre Pilette,Gordini,2.0
+1954,18,Luigi Villoresi,Lancia,2.0
+1954,18,Umberto Maglioli,Ferrari,2.0
+1954,23,Troy Ruttman,Kurtis Kraft Offenhauser,1.5
+1954,23,Duane Carter,Kurtis Kraft Offenhauser,1.5
+1954,25,Alberto Ascari,Lancia,1.1
+1954,26,Jean Behra,Gordini,0.1
+1955,1,Juan Manuel Fangio,Mercedes-Benz,40.0
+1955,2,Stirling Moss,Mercedes-Benz,23.0
+1955,3,Eugenio Castellotti,Ferrari,12.0
+1955,4,Maurice Trintignant,Ferrari,11.3
+1955,5,Nino Farina,Ferrari,10.3
+1955,6,Piero Taruffi,Mercedes-Benz,9.0
+1955,7,Bob Sweikert,Kurtis Kraft Offenhauser,8.0
+1955,8,Roberto Mieres,Maserati,7.0
+1955,9,Luigi Musso,Maserati,6.0
+1955,9,Jean Behra,Maserati,6.0
+1955,11,Karl Kling,Mercedes-Benz,5.0
+1955,12,Jimmy Davies,Kurtis Kraft Offenhauser,4.0
+1955,13,Paul Russo,Kurtis Kraft Offenhauser,3.0
+1955,13,Tony Bettenhausen,Kurtis Kraft Offenhauser,3.0
+1955,13,Johnny Thomson,Kuzma Offenhauser,3.0
+1955,13,Paul Frere,Ferrari,3.0
+1955,17,Jose Froilan Gonzalez,Ferrari,2.0
+1955,17,Cesare Perdisa,Maserati,2.0
+1955,17,Luigi Villoresi,Lancia,2.0
+1955,17,Carlos Menditeguy,Maserati,2.0
+1955,21,Umberto Maglioli,Ferrari,1.3
+1955,22,Hans Herrmann,Mercedes-Benz,1.0
+1955,22,Walt Faulkner,Kurtis Kraft Offenhauser,1.0
+1955,22,Bill Homeier,Kurtis Kraft Offenhauser,1.0
+1955,22,Bill Vukovich,Kurtis Kraft Offenhauser,1.0
+1956,1,Juan Manuel Fangio,Ferrari,30.0
+1956,2,Stirling Moss,Maserati,27.0
+1956,3,Peter Collins,Ferrari,25.0
+1956,4,Jean Behra,Maserati,22.0
+1956,5,Pat Flaherty,Watson Offenhauser,8.0
+1956,6,Eugenio Castellotti,Ferrari,7.5
+1956,7,Sam Hanks,Kurtis Kraft Offenhauser,6.0
+1956,7,Paul Frere,Ferrari,6.0
+1956,7,Paco Godia,Maserati,6.0
+1956,10,Jack Fairman,Connaught Alta,5.0
+1956,11,Mike Hawthorn,BRM,4.0
+1956,11,Luigi Musso,Ferrari,4.0
+1956,11,Don Freeland,Phillips Offenhauser,4.0
+1956,11,Ron Flockhart,Connaught Alta,4.0
+1956,15,Johnnie Parsons,Kuzma Offenhauser,3.0
+1956,15,Harry Schell,Vanwall,3.0
+1956,15,Alfonso de Portago,Ferrari,3.0
+1956,15,Cesare Perdisa,Maserati,3.0
+1956,19,Olivier Gendebien,Ferrari,2.0
+1956,19,Hermano da Silva Ramos,Gordini,2.0
+1956,19,Dick Rathmann,Kurtis Kraft Offenhauser,2.0
+1956,19,Luigi Villoresi,Maserati,2.0
+1956,19,Horace Gould,Maserati,2.0
+1956,19,Louis Rosier,Maserati,2.0
+1956,25,Gerino Gerini,Maserati,1.5
+1956,25,Chico Landi,Maserati,1.5
+1956,27,Paul Russo,Kurtis Kraft Novi,1.0
+1957,1,Juan Manuel Fangio,Maserati,40.0
+1957,2,Stirling Moss,Vanwall,25.0
+1957,3,Luigi Musso,Ferrari,16.0
+1957,4,Mike Hawthorn,Ferrari,13.0
+1957,5,Tony Brooks,Vanwall,11.0
+1957,6,Masten Gregory,Maserati,10.0
+1957,6,Harry Schell,Maserati,10.0
+1957,8,Sam Hanks,Epperly Offenhauser,8.0
+1957,8,Peter Collins,Ferrari,8.0
+1957,10,Jim Rathmann,Epperly Offenhauser,7.0
+1957,11,Jean Behra,Maserati,6.0
+1957,12,Stuart Lewis-Evans,Vanwall,5.0
+1957,12,Maurice Trintignant,Ferrari,5.0
+1957,14,Carlos Menditeguy,Maserati,4.0
+1957,14,Jimmy Bryan,Kuzma Offenhauser,4.0
+1957,14,Wolfgang von Trips,Ferrari,4.0
+1957,17,Paul Russo,Kurtis Kraft Novi,3.0
+1957,18,Andy Linden,Kurtis Kraft Offenhauser,2.0
+1957,18,Roy Salvadori,Cooper Climax,2.0
+1957,20,Alfonso de Portago,Ferrari,1.0
+1957,20,Jose Froilan Gonzalez,Ferrari,1.0
+1957,20,Giorgio Scarlatti,Maserati,1.0
+1958,1,Mike Hawthorn,Ferrari,42.0
+1958,2,Stirling Moss,Vanwall,41.0
+1958,3,Tony Brooks,Vanwall,24.0
+1958,4,Roy Salvadori,Cooper Climax,15.0
+1958,5,Peter Collins,Ferrari,14.0
+1958,5,Harry Schell,BRM,14.0
+1958,7,Maurice Trintignant,Cooper Climax,12.0
+1958,7,Luigi Musso,Ferrari,12.0
+1958,9,Stuart Lewis-Evans,Vanwall,11.0
+1958,10,Phil Hill,Ferrari,9.0
+1958,10,Jean Behra,BRM,9.0
+1958,10,Wolfgang von Trips,Ferrari,9.0
+1958,13,Jimmy Bryan,Epperly Offenhauser,8.0
+1958,14,Juan Manuel Fangio,Maserati,7.0
+1958,15,George Amick,Epperly Offenhauser,6.0
+1958,16,Tony Bettenhausen,Epperly Offenhauser,4.0
+1958,16,Johnny Boyd,Kurtis Kraft Offenhauser,4.0
+1958,18,Jack Brabham,Cooper Climax,3.0
+1958,18,Cliff Allison,Lotus Climax,3.0
+1958,18,Jo Bonnier,BRM,3.0
+1958,21,Jim Rathmann,Epperly Offenhauser,2.0
+1959,1,Jack Brabham,Cooper Climax,31.0
+1959,2,Tony Brooks,Ferrari,27.0
+1959,3,Stirling Moss,Cooper Climax,25.5
+1959,4,Phil Hill,Ferrari,20.0
+1959,5,Maurice Trintignant,Cooper Climax,19.0
+1959,6,Bruce McLaren,Cooper Climax,16.5
+1959,7,Dan Gurney,Ferrari,13.0
+1959,8,Jo Bonnier,BRM,10.0
+1959,8,Masten Gregory,Cooper Climax,10.0
+1959,10,Rodger Ward,Kurtis Kraft Offenhauser,8.0
+1959,11,Jim Rathmann,Watson Offenhauser,6.0
+1959,12,Johnny Thomson,Lesovsky Offenhauser,5.0
+1959,12,Innes Ireland,Lotus Climax,5.0
+1959,12,Harry Schell,Cooper Climax,5.0
+1959,15,Tony Bettenhausen,Epperly Offenhauser,3.0
+1959,15,Olivier Gendebien,Ferrari,3.0
+1959,17,Paul Goldsmith,Epperly Offenhauser,2.0
+1959,17,Jean Behra,Ferrari,2.0
+1959,17,Cliff Allison,Ferrari,2.0
+1960,1,Jack Brabham,Cooper Climax,43.0
+1960,2,Bruce McLaren,Cooper Climax,34.0
+1960,3,Stirling Moss,Lotus Climax,19.0
+1960,4,Innes Ireland,Lotus Climax,18.0
+1960,5,Phil Hill,Cooper Climax,16.0
+1960,6,Olivier Gendebien,Cooper Climax,10.0
+1960,6,Wolfgang von Trips,Cooper Maserati,10.0
+1960,8,Jim Rathmann,Watson Offenhauser,8.0
+1960,8,Richie Ginther,Ferrari,8.0
+1960,8,Jim Clark,Lotus Climax,8.0
+1960,11,Tony Brooks,Cooper Climax,7.0
+1960,12,Cliff Allison,Ferrari,6.0
+1960,12,Rodger Ward,Watson Offenhauser,6.0
+1960,12,John Surtees,Lotus Climax,6.0
+1960,15,Paul Goldsmith,Epperly Offenhauser,4.0
+1960,15,Graham Hill,BRM,4.0
+1960,15,Willy Mairesse,Ferrari,4.0
+1960,15,Jo Bonnier,BRM,4.0
+1960,19,Carlos Menditeguy,Cooper Maserati,3.0
+1960,19,Don Branson,Phillips Offenhauser,3.0
+1960,19,Henry Taylor,Cooper Climax,3.0
+1960,19,Giulio Cabianca,Cooper Castellotti,3.0
+1960,23,Johnny Thomson,Lesovsky Offenhauser,2.0
+1960,24,Eddie Johnson,Trevis Offenhauser,1.0
+1960,24,Lucien Bianchi,Cooper Climax,1.0
+1960,24,Ron Flockhart,Cooper Climax,1.0
+1960,24,Hans Herrmann,Porsche,1.0
+1961,1,Phil Hill,Ferrari,34.0
+1961,2,Wolfgang von Trips,Ferrari,33.0
+1961,3,Stirling Moss,Lotus Climax,21.0
+1961,3,Dan Gurney,Porsche,21.0
+1961,5,Richie Ginther,Ferrari,16.0
+1961,6,Innes Ireland,Lotus Climax,12.0
+1961,7,Jim Clark,Lotus Climax,11.0
+1961,7,Bruce McLaren,Cooper Climax,11.0
+1961,9,Giancarlo Baghetti,Ferrari,9.0
+1961,10,Tony Brooks,BRM Climax,6.0
+1961,11,Jack Brabham,Cooper Climax,4.0
+1961,11,John Surtees,Cooper Climax,4.0
+1961,13,Olivier Gendebien,Lotus Climax,3.0
+1961,13,Jackie Lewis,Cooper Climax,3.0
+1961,13,Jo Bonnier,Porsche,3.0
+1961,13,Graham Hill,BRM Climax,3.0
+1961,17,Roy Salvadori,Cooper Climax,2.0
+1962,1,Graham Hill,BRM,42.0
+1962,2,Jim Clark,Lotus Climax,30.0
+1962,3,Bruce McLaren,Cooper Climax,27.0
+1962,4,John Surtees,Lola Climax,19.0
+1962,5,Dan Gurney,Porsche,15.0
+1962,6,Phil Hill,Ferrari,14.0
+1962,7,Tony Maggs,Cooper Climax,13.0
+1962,8,Richie Ginther,BRM,10.0
+1962,9,Jack Brabham,Brabham Climax,9.0
+1962,10,Trevor Taylor,Lotus Climax,6.0
+1962,11,Giancarlo Baghetti,Ferrari,5.0
+1962,12,Lorenzo Bandini,Ferrari,4.0
+1962,12,Ricardo Rodriguez,Ferrari,4.0
+1962,14,Willy Mairesse,Ferrari,3.0
+1962,14,Jo Bonnier,Porsche,3.0
+1962,16,Innes Ireland,Lotus Climax,2.0
+1962,16,Carel Godin de Beaufort,Porsche,2.0
+1962,18,Masten Gregory,Lotus BRM,1.0
+1962,18,Neville Lederle,Lotus Climax,1.0
+1963,1,Jim Clark,Lotus Climax,54.0
+1963,2,Graham Hill,BRM,29.0
+1963,2,Richie Ginther,BRM,29.0
+1963,4,John Surtees,Ferrari,22.0
+1963,5,Dan Gurney,Brabham Climax,19.0
+1963,6,Bruce McLaren,Cooper Climax,17.0
+1963,7,Jack Brabham,Brabham Climax,14.0
+1963,8,Tony Maggs,Cooper Climax,9.0
+1963,9,Innes Ireland,BRP BRM,6.0
+1963,9,Lorenzo Bandini,Ferrari,6.0
+1963,9,Jo Bonnier,Cooper Climax,6.0
+1963,12,Gerhard Mitter,Porsche,3.0
+1963,12,Jim Hall,Lotus BRM,3.0
+1963,14,Carel Godin de Beaufort,Porsche,2.0
+1963,15,Trevor Taylor,Lotus Climax,1.0
+1963,15,Ludovico Scarfiotti,Ferrari,1.0
+1963,15,Jo Siffert,Lotus BRM,1.0
+1964,1,John Surtees,Ferrari,40.0
+1964,2,Graham Hill,BRM,39.0
+1964,3,Jim Clark,Lotus Climax,32.0
+1964,4,Lorenzo Bandini,Ferrari,23.0
+1964,4,Richie Ginther,BRM,23.0
+1964,6,Dan Gurney,Brabham Climax,19.0
+1964,7,Bruce McLaren,Cooper Climax,13.0
+1964,8,Peter Arundell,Lotus Climax,11.0
+1964,8,Jack Brabham,Brabham Climax,11.0
+1964,10,Jo Siffert,Brabham BRM,7.0
+1964,11,Bob Anderson,Brabham Climax,5.0
+1964,12,Tony Maggs,BRM,4.0
+1964,12,Mike Spence,Lotus Climax,4.0
+1964,12,Innes Ireland,BRP BRM,4.0
+1964,15,Jo Bonnier,Brabham Climax,3.0
+1964,16,Chris Amon,Lotus BRM,2.0
+1964,16,Maurice Trintignant,BRM,2.0
+1964,16,Walt Hansgen,Lotus Climax,2.0
+1964,19,Mike Hailwood,Lotus BRM,1.0
+1964,19,Phil Hill,Cooper Climax,1.0
+1964,19,Trevor Taylor,BRP BRM,1.0
+1964,19,Pedro Rodriguez,Ferrari,1.0
+1965,1,Jim Clark,Lotus Climax,54.0
+1965,2,Graham Hill,BRM,40.0
+1965,3,Jackie Stewart,BRM,33.0
+1965,4,Dan Gurney,Brabham Climax,25.0
+1965,5,John Surtees,Ferrari,17.0
+1965,6,Lorenzo Bandini,Ferrari,13.0
+1965,7,Richie Ginther,Honda,11.0
+1965,8,Mike Spence,Lotus Climax,10.0
+1965,8,Bruce McLaren,Cooper Climax,10.0
+1965,10,Jack Brabham,Brabham Climax,9.0
+1965,11,Denny Hulme,Brabham Climax,5.0
+1965,11,Jo Siffert,Brabham BRM,5.0
+1965,13,Jochen Rindt,Cooper Climax,4.0
+1965,14,Pedro Rodriguez,Ferrari,2.0
+1965,14,Ronnie Bucknum,Honda,2.0
+1965,14,Richard Attwood,Lotus BRM,2.0
+1966,1,Jack Brabham,Brabham Repco,42.0
+1966,2,John Surtees,Cooper Maserati,28.0
+1966,3,Jochen Rindt,Cooper Maserati,22.0
+1966,4,Denny Hulme,Brabham Repco,18.0
+1966,5,Graham Hill,BRM,17.0
+1966,6,Jim Clark,Lotus BRM,16.0
+1966,7,Jackie Stewart,BRM,14.0
+1966,8,Mike Parkes,Ferrari,12.0
+1966,8,Lorenzo Bandini,Ferrari,12.0
+1966,10,Ludovico Scarfiotti,Ferrari,9.0
+1966,11,Richie Ginther,Honda,5.0
+1966,12,Dan Gurney,Eagle Climax,4.0
+1966,12,Mike Spence,Lotus BRM,4.0
+1966,14,Bob Bondurant,Eagle Weslake,3.0
+1966,14,Jo Siffert,Cooper Maserati,3.0
+1966,14,Bruce McLaren,McLaren Ford,3.0
+1966,17,John Taylor,Brabham BRM,1.0
+1966,17,Bob Anderson,Brabham Climax,1.0
+1966,17,Peter Arundell,Lotus BRM,1.0
+1966,17,Jo Bonnier,Cooper Maserati,1.0
+1967,1,Denny Hulme,Brabham Repco,51.0
+1967,2,Jack Brabham,Brabham Repco,46.0
+1967,3,Jim Clark,Lotus Ford,41.0
+1967,4,John Surtees,Honda,20.0
+1967,4,Chris Amon,Ferrari,20.0
+1967,6,Pedro Rodriguez,Cooper Maserati,15.0
+1967,6,Graham Hill,Lotus Ford,15.0
+1967,8,Dan Gurney,Eagle Climax,13.0
+1967,9,Jackie Stewart,BRM,10.0
+1967,10,Mike Spence,BRM,9.0
+1967,11,John Love,Cooper Climax,6.0
+1967,11,Jochen Rindt,Cooper Maserati,6.0
+1967,11,Jo Siffert,Cooper Maserati,6.0
+1967,14,Bruce McLaren,McLaren BRM,3.0
+1967,14,Jo Bonnier,Cooper Maserati,3.0
+1967,16,Bob Anderson,Brabham Climax,2.0
+1967,16,Mike Parkes,Ferrari,2.0
+1967,16,Chris Irwin,BRM,2.0
+1967,19,Ludovico Scarfiotti,Eagle Weslake,1.0
+1967,19,Guy Ligier,Brabham Repco,1.0
+1967,19,Jacky Ickx,Cooper Maserati,1.0
+1968,1,Graham Hill,Lotus Ford,48.0
+1968,2,Jackie Stewart,Matra Ford,36.0
+1968,3,Denny Hulme,McLaren Ford,33.0
+1968,4,Jacky Ickx,Ferrari,27.0
+1968,5,Bruce McLaren,McLaren Ford,22.0
+1968,6,Pedro Rodriguez,BRM,18.0
+1968,7,Jo Siffert,Lotus Ford,12.0
+1968,7,John Surtees,Honda,12.0
+1968,9,Jean-Pierre Beltoise,Matra,11.0
+1968,10,Chris Amon,Ferrari,10.0
+1968,11,Jim Clark,Lotus Ford,9.0
+1968,12,Jochen Rindt,Brabham Repco,8.0
+1968,13,Richard Attwood,BRM,6.0
+1968,13,Johnny Servoz-Gavin,Matra Ford,6.0
+1968,13,Jackie Oliver,Lotus Ford,6.0
+1968,13,Ludovico Scarfiotti,Cooper BRM,6.0
+1968,17,Lucien Bianchi,Cooper BRM,5.0
+1968,17,Vic Elford,Cooper BRM,5.0
+1968,19,Brian Redman,Cooper BRM,4.0
+1968,19,Piers Courage,BRM,4.0
+1968,21,Dan Gurney,McLaren Ford,3.0
+1968,21,Jo Bonnier,Honda,3.0
+1968,23,Silvio Moser,Brabham Repco,2.0
+1968,23,Jack Brabham,Brabham Repco,2.0
+1969,1,Jackie Stewart,Matra Ford,63.0
+1969,2,Jacky Ickx,Brabham Ford,37.0
+1969,3,Bruce McLaren,McLaren Ford,26.0
+1969,4,Jochen Rindt,Lotus Ford,22.0
+1969,5,Jean-Pierre Beltoise,Matra Ford,21.0
+1969,6,Denny Hulme,McLaren Ford,20.0
+1969,7,Graham Hill,Lotus Ford,19.0
+1969,8,Piers Courage,Brabham Ford,16.0
+1969,9,Jo Siffert,Lotus Ford,15.0
+1969,10,Jack Brabham,Brabham Ford,14.0
+1969,11,John Surtees,BRM,6.0
+1969,12,Chris Amon,Ferrari,4.0
+1969,13,Richard Attwood,Brabham Ford,3.0
+1969,13,Vic Elford,McLaren Ford,3.0
+1969,13,Pedro Rodriguez,Ferrari,3.0
+1969,16,Johnny Servoz-Gavin,Matra Ford,1.0
+1969,16,Silvio Moser,Brabham Ford,1.0
+1969,16,Jackie Oliver,BRM,1.0
+1970,1,Jochen Rindt,Lotus Ford,45.0
+1970,2,Jacky Ickx,Ferrari,40.0
+1970,3,Clay Regazzoni,Ferrari,33.0
+1970,4,Denny Hulme,McLaren Ford,27.0
+1970,5,Jack Brabham,Brabham Ford,25.0
+1970,5,Jackie Stewart,Tyrrell Ford,25.0
+1970,7,Pedro Rodriguez,BRM,23.0
+1970,7,Chris Amon,March Ford,23.0
+1970,9,Jean-Pierre Beltoise,Matra,16.0
+1970,10,Emerson Fittipaldi,Lotus Ford,12.0
+1970,11,Rolf Stommelen,Brabham Ford,10.0
+1970,12,Henri Pescarolo,Matra,8.0
+1970,13,Graham Hill,Lotus Ford,7.0
+1970,14,Bruce McLaren,McLaren Ford,6.0
+1970,15,Mario Andretti,March Ford,4.0
+1970,15,Reine Wisell,Lotus Ford,4.0
+1970,17,Ignazio Giunti,Ferrari,3.0
+1970,17,John Surtees,Surtees Ford,3.0
+1970,19,John Miles,Lotus Ford,2.0
+1970,19,Johnny Servoz-Gavin,March Ford,2.0
+1970,19,Jackie Oliver,BRM,2.0
+1970,22,Dan Gurney,McLaren Ford,1.0
+1970,22,Francois Cevert,March Ford,1.0
+1970,22,Peter Gethin,McLaren Ford,1.0
+1970,22,Derek Bell,Surtees Ford,1.0
+1971,1,Jackie Stewart,Tyrrell Ford,62.0
+1971,2,Ronnie Peterson,March Ford,33.0
+1971,3,Francois Cevert,Tyrrell Ford,26.0
+1971,4,Jacky Ickx,Ferrari,19.0
+1971,4,Jo Siffert,BRM,19.0
+1971,6,Emerson Fittipaldi,Lotus Ford,16.0
+1971,7,Clay Regazzoni,Ferrari,13.0
+1971,8,Mario Andretti,Ferrari,12.0
+1971,9,Peter Gethin,BRM,9.0
+1971,9,Pedro Rodriguez,BRM,9.0
+1971,9,Chris Amon,Matra,9.0
+1971,9,Reine Wisell,Lotus Ford,9.0
+1971,9,Denny Hulme,McLaren Ford,9.0
+1971,14,Tim Schenken,Brabham Ford,5.0
+1971,14,Howden Ganley,BRM,5.0
+1971,16,Mark Donohue,Sin equipo,4.0
+1971,16,Henri Pescarolo,March Ford,4.0
+1971,18,Mike Hailwood,Surtees Ford,3.0
+1971,18,John Surtees,Surtees Ford,3.0
+1971,18,Rolf Stommelen,Surtees Ford,3.0
+1971,21,Graham Hill,Brabham Ford,2.0
+1971,22,Jean-Pierre Beltoise,Matra,1.0
+1972,1,Emerson Fittipaldi,Lotus Ford,61.0
+1972,2,Jackie Stewart,Tyrrell Ford,45.0
+1972,3,Denny Hulme,McLaren Ford,39.0
+1972,4,Jacky Ickx,Ferrari,27.0
+1972,5,Peter Revson,McLaren Ford,23.0
+1972,6,Francois Cevert,Tyrrell Ford,15.0
+1972,6,Clay Regazzoni,Ferrari,15.0
+1972,8,Mike Hailwood,Surtees Ford,13.0
+1972,9,Ronnie Peterson,March Ford,12.0
+1972,9,Chris Amon,Matra,12.0
+1972,11,Jean-Pierre Beltoise,BRM,9.0
+1972,12,Mario Andretti,Ferrari,4.0
+1972,12,Howden Ganley,BRM,4.0
+1972,12,Brian Redman,BRM,4.0
+1972,12,Graham Hill,Brabham Ford,4.0
+1972,16,Andrea de Adamich,Surtees Ford,3.0
+1972,16,Carlos Reutemann,Brabham Ford,3.0
+1972,16,Carlos Pace,March Ford,3.0
+1972,19,Tim Schenken,Surtees Ford,2.0
+1972,20,Arturo Merzario,Ferrari,1.0
+1972,20,Peter Gethin,BRM,1.0
+1973,1,Jackie Stewart,Tyrrell Ford,71.0
+1973,2,Emerson Fittipaldi,Lotus Ford,55.0
+1973,3,Ronnie Peterson,Lotus Ford,52.0
+1973,4,Francois Cevert,Tyrrell Ford,47.0
+1973,5,Peter Revson,McLaren Ford,38.0
+1973,6,Denny Hulme,McLaren Ford,26.0
+1973,7,Carlos Reutemann,Brabham Ford,16.0
+1973,8,James Hunt,March Ford,14.0
+1973,9,Jacky Ickx,Iso Marlboro Ford,12.0
+1973,10,Jean-Pierre Beltoise,BRM,9.0
+1973,11,Carlos Pace,Surtees Ford,7.0
+1973,12,Arturo Merzario,Ferrari,6.0
+1973,13,George Follmer,Shadow Ford,5.0
+1973,14,Jackie Oliver,Shadow Ford,4.0
+1973,15,Andrea de Adamich,Brabham Ford,3.0
+1973,15,Wilson Fittipaldi,Brabham Ford,3.0
+1973,17,Niki Lauda,BRM,2.0
+1973,17,Clay Regazzoni,BRM,2.0
+1973,19,Chris Amon,Tyrrell Ford,1.0
+1973,19,Gijs van Lennep,Iso Marlboro Ford,1.0
+1973,19,Howden Ganley,Iso Marlboro Ford,1.0
+1974,1,Emerson Fittipaldi,McLaren Ford,55.0
+1974,2,Clay Regazzoni,Ferrari,52.0
+1974,3,Jody Scheckter,Tyrrell Ford,45.0
+1974,4,Niki Lauda,Ferrari,38.0
+1974,5,Ronnie Peterson,Lotus Ford,35.0
+1974,6,Carlos Reutemann,Brabham Ford,32.0
+1974,7,Denny Hulme,McLaren Ford,20.0
+1974,8,James Hunt,Hesketh Ford,15.0
+1974,9,Patrick Depailler,Tyrrell Ford,14.0
+1974,10,Jacky Ickx,Lotus Ford,12.0
+1974,10,Mike Hailwood,McLaren Ford,12.0
+1974,12,Carlos Pace,Brabham Ford,11.0
+1974,13,Jean-Pierre Beltoise,BRM,10.0
+1974,14,Jean-Pierre Jarier,Shadow Ford,6.0
+1974,14,John Watson,Brabham Ford,6.0
+1974,16,Hans-Joachim Stuck,March Ford,5.0
+1974,17,Arturo Merzario,Iso Marlboro Ford,4.0
+1974,18,Graham Hill,Lola Ford,1.0
+1974,18,Tom Pryce,Shadow Ford,1.0
+1974,18,Vittorio Brambilla,March Ford,1.0
+1975,1,Niki Lauda,Ferrari,64.5
+1975,2,Emerson Fittipaldi,McLaren Ford,45.0
+1975,3,Carlos Reutemann,Brabham Ford,37.0
+1975,4,James Hunt,Hesketh Ford,33.0
+1975,5,Clay Regazzoni,Ferrari,25.0
+1975,6,Carlos Pace,Brabham Ford,24.0
+1975,7,Jody Scheckter,Tyrrell Ford,20.0
+1975,7,Jochen Mass,McLaren Ford,20.0
+1975,9,Patrick Depailler,Tyrrell Ford,12.0
+1975,10,Tom Pryce,Shadow Ford,8.0
+1975,11,Vittorio Brambilla,March Ford,6.5
+1975,12,Jacques Laffite,Frank Williams Racing Cars/Williams,6.0
+1975,12,Ronnie Peterson,Lotus Ford,6.0
+1975,14,Mario Andretti,Parnelli Ford,5.0
+1975,15,Mark Donohue,March Ford,4.0
+1975,16,Jacky Ickx,Lotus Ford,3.0
+1975,17,Alan Jones,Hill Ford,2.0
+1975,18,Jean-Pierre Jarier,Shadow Ford,1.5
+1975,19,Tony Brise,Hill Ford,1.0
+1975,19,Gijs van Lennep,Ensign Ford,1.0
+1975,21,Lella Lombardi,Frank Williams Racing Cars/Williams,0.5
+1976,1,James Hunt,McLaren Ford,69.0
+1976,2,Niki Lauda,Ferrari,68.0
+1976,3,Jody Scheckter,Tyrrell Ford,49.0
+1976,4,Patrick Depailler,Tyrrell Ford,39.0
+1976,5,Clay Regazzoni,Ferrari,31.0
+1976,6,Mario Andretti,Lotus Ford,22.0
+1976,7,John Watson,Penske Ford,20.0
+1976,7,Jacques Laffite,Ligier Matra,20.0
+1976,9,Jochen Mass,McLaren Ford,19.0
+1976,10,Gunnar Nilsson,Lotus Ford,11.0
+1976,11,Ronnie Peterson,March Ford,10.0
+1976,11,Tom Pryce,Shadow Ford,10.0
+1976,13,Hans-Joachim Stuck,March Ford,8.0
+1976,14,Carlos Pace,Brabham Alfa Romeo,7.0
+1976,14,Alan Jones,Surtees Ford,7.0
+1976,16,Carlos Reutemann,Ferrari,3.0
+1976,16,Emerson Fittipaldi,Fittipaldi Ford,3.0
+1976,18,Chris Amon,Wolf-Williams,2.0
+1976,19,Rolf Stommelen,Brabham Alfa Romeo,1.0
+1976,19,Vittorio Brambilla,March Ford,1.0
+1977,1,Niki Lauda,Ferrari,72.0
+1977,2,Jody Scheckter,Wolf Ford,55.0
+1977,3,Mario Andretti,Lotus Ford,47.0
+1977,4,Carlos Reutemann,Ferrari,42.0
+1977,5,James Hunt,McLaren Ford,40.0
+1977,6,Jochen Mass,McLaren Ford,25.0
+1977,7,Alan Jones,Shadow Ford,22.0
+1977,8,Gunnar Nilsson,Lotus Ford,20.0
+1977,8,Patrick Depailler,Tyrrell Ford,20.0
+1977,10,Jacques Laffite,Ligier Matra,18.0
+1977,11,Hans-Joachim Stuck,Brabham Alfa Romeo,12.0
+1977,12,Emerson Fittipaldi,Fittipaldi Ford,11.0
+1977,13,John Watson,Brabham Alfa Romeo,9.0
+1977,14,Ronnie Peterson,Tyrrell Ford,7.0
+1977,15,Carlos Pace,Brabham Alfa Romeo,6.0
+1977,15,Vittorio Brambilla,Surtees Ford,6.0
+1977,17,Patrick Tambay,Ensign Ford,5.0
+1977,17,Clay Regazzoni,Ensign Ford,5.0
+1977,19,Renzo Zorzi,Shadow Ford,1.0
+1977,19,Jean-Pierre Jarier,Ligier Matra,1.0
+1977,19,Riccardo Patrese,Shadow Ford,1.0
+1978,1,Mario Andretti,Lotus Ford,64.0
+1978,2,Ronnie Peterson,Lotus Ford,51.0
+1978,3,Carlos Reutemann,Ferrari,48.0
+1978,4,Niki Lauda,Brabham Alfa Romeo,44.0
+1978,5,Patrick Depailler,Tyrrell Ford,34.0
+1978,6,John Watson,Brabham Alfa Romeo,25.0
+1978,7,Jody Scheckter,Wolf Ford,24.0
+1978,8,Jacques Laffite,Ligier Matra,19.0
+1978,9,Gilles Villeneuve,Ferrari,17.0
+1978,9,Emerson Fittipaldi,Fittipaldi Ford,17.0
+1978,11,Alan Jones,Williams Ford,11.0
+1978,11,Riccardo Patrese,Arrows Ford,11.0
+1978,13,James Hunt,McLaren Ford,8.0
+1978,13,Patrick Tambay,McLaren Ford,8.0
+1978,15,Didier Pironi,Tyrrell Ford,7.0
+1978,16,Clay Regazzoni,Shadow Ford,4.0
+1978,17,Jean-Pierre Jabouille,Renault,3.0
+1978,18,Hans-Joachim Stuck,Shadow Ford,2.0
+1978,19,Hector Rebaque,Lotus Ford,1.0
+1978,19,Vittorio Brambilla,Surtees Ford,1.0
+1978,19,Derek Daly,Ensign Ford,1.0
+1979,1,Jody Scheckter,Ferrari,51.0
+1979,2,Gilles Villeneuve,Ferrari,47.0
+1979,3,Alan Jones,Williams Ford,40.0
+1979,4,Jacques Laffite,Ligier Ford,36.0
+1979,5,Clay Regazzoni,Williams Ford,29.0
+1979,6,Patrick Depailler,Ligier Ford,20.0
+1979,6,Carlos Reutemann,Lotus Ford,20.0
+1979,8,Rene Arnoux,Renault,17.0
+1979,9,John Watson,McLaren Ford,15.0
+1979,10,Didier Pironi,Tyrrell Ford,14.0
+1979,10,Jean-Pierre Jarier,Tyrrell Ford,14.0
+1979,10,Mario Andretti,Lotus Ford,14.0
+1979,13,Jean-Pierre Jabouille,Renault,9.0
+1979,14,Niki Lauda,Brabham Ford,4.0
+1979,15,Nelson Piquet,Brabham Ford,3.0
+1979,15,Elio de Angelis,Shadow Ford,3.0
+1979,15,Jacky Ickx,Ligier Ford,3.0
+1979,15,Jochen Mass,Arrows Ford,3.0
+1979,19,Riccardo Patrese,Arrows Ford,2.0
+1979,19,Hans-Joachim Stuck,ATS Ford,2.0
+1979,21,Emerson Fittipaldi,Fittipaldi Ford,1.0
+1980,1,Alan Jones,Williams Ford,67.0
+1980,2,Nelson Piquet,Brabham Ford,54.0
+1980,3,Carlos Reutemann,Williams Ford,42.0
+1980,4,Jacques Laffite,Ligier Ford,34.0
+1980,5,Didier Pironi,Ligier Ford,32.0
+1980,6,Rene Arnoux,Renault,29.0
+1980,7,Elio de Angelis,Lotus Ford,13.0
+1980,8,Jean-Pierre Jabouille,Renault,9.0
+1980,9,Riccardo Patrese,Arrows Ford,7.0
+1980,10,Keke Rosberg,Fittipaldi Ford,6.0
+1980,10,Derek Daly,Tyrrell Ford,6.0
+1980,10,John Watson,McLaren Ford,6.0
+1980,10,Jean-Pierre Jarier,Tyrrell Ford,6.0
+1980,10,Gilles Villeneuve,Ferrari,6.0
+1980,15,Emerson Fittipaldi,Fittipaldi Ford,5.0
+1980,15,Alain Prost,McLaren Ford,5.0
+1980,17,Jochen Mass,Arrows Ford,4.0
+1980,17,Bruno Giacomelli,Alfa Romeo,4.0
+1980,19,Jody Scheckter,Ferrari,2.0
+1980,20,Hector Rebaque,Brabham Ford,1.0
+1980,20,Mario Andretti,Lotus Ford,1.0
+1981,1,Nelson Piquet,Brabham Ford,50.0
+1981,2,Carlos Reutemann,Williams Ford,49.0
+1981,3,Alan Jones,Williams Ford,46.0
+1981,4,Jacques Laffite,Ligier Matra,44.0
+1981,5,Alain Prost,Renault,43.0
+1981,6,John Watson,McLaren Ford,27.0
+1981,7,Gilles Villeneuve,Ferrari,25.0
+1981,8,Elio de Angelis,Lotus Ford,14.0
+1981,9,Rene Arnoux,Renault,11.0
+1981,9,Hector Rebaque,Brabham Ford,11.0
+1981,11,Riccardo Patrese,Arrows Ford,10.0
+1981,11,Eddie Cheever,Tyrrell Ford,10.0
+1981,13,Didier Pironi,Ferrari,9.0
+1981,14,Nigel Mansell,Lotus Ford,8.0
+1981,15,Bruno Giacomelli,Alfa Romeo,7.0
+1981,16,Marc Surer,Theodore Ford,4.0
+1981,17,Mario Andretti,Alfa Romeo,3.0
+1981,18,Patrick Tambay,Ligier Matra,1.0
+1981,18,Andrea de Cesaris,McLaren Ford,1.0
+1981,18,Slim Borgudd,ATS Ford,1.0
+1981,18,Eliseo Salazar,Ensign Ford,1.0
+1982,1,Keke Rosberg,Williams Ford,44.0
+1982,2,Didier Pironi,Ferrari,39.0
+1982,2,John Watson,McLaren Ford,39.0
+1982,4,Alain Prost,Renault,34.0
+1982,5,Niki Lauda,McLaren Ford,30.0
+1982,6,Rene Arnoux,Renault,28.0
+1982,7,Patrick Tambay,Ferrari,25.0
+1982,7,Michele Alboreto,Tyrrell Ford,25.0
+1982,9,Elio de Angelis,Lotus Ford,23.0
+1982,10,Riccardo Patrese,Brabham BMW,21.0
+1982,11,Nelson Piquet,Brabham BMW,20.0
+1982,12,Eddie Cheever,Ligier Matra,15.0
+1982,13,Derek Daly,Williams Ford,8.0
+1982,14,Nigel Mansell,Lotus Ford,7.0
+1982,15,Carlos Reutemann,Williams Ford,6.0
+1982,15,Gilles Villeneuve,Ferrari,6.0
+1982,17,Andrea de Cesaris,Alfa Romeo,5.0
+1982,17,Jacques Laffite,Ligier Matra,5.0
+1982,19,Mario Andretti,Ferrari,4.0
+1982,20,Jean-Pierre Jarier,Osella Ford,3.0
+1982,20,Marc Surer,Arrows Ford,3.0
+1982,22,Manfred Winkelhock,ATS Ford,2.0
+1982,22,Eliseo Salazar,ATS Ford,2.0
+1982,22,Bruno Giacomelli,Alfa Romeo,2.0
+1982,22,Mauro Baldi,Arrows Ford,2.0
+1982,26,Chico Serra,Fittipaldi Ford,1.0
+1983,1,Nelson Piquet,Brabham BMW,59.0
+1983,2,Alain Prost,Renault,57.0
+1983,3,Rene Arnoux,Ferrari,49.0
+1983,4,Patrick Tambay,Ferrari,40.0
+1983,5,Keke Rosberg,Williams Honda,27.0
+1983,6,John Watson,McLaren Ford,22.0
+1983,7,Eddie Cheever,Renault,22.0
+1983,8,Andrea de Cesaris,Alfa Romeo,15.0
+1983,9,Riccardo Patrese,Brabham BMW,13.0
+1983,10,Niki Lauda,McLaren TAG,12.0
+1983,11,Jacques Laffite,Williams Honda,11.0
+1983,12,Michele Alboreto,Tyrrell Ford,10.0
+1983,13,Nigel Mansell,Lotus Renault,10.0
+1983,14,Derek Warwick,Toleman Hart,9.0
+1983,15,Marc Surer,Arrows Ford,4.0
+1983,16,Mauro Baldi,Alfa Romeo,3.0
+1983,17,Elio de Angelis,Lotus Renault,2.0
+1983,18,Danny Sullivan,Tyrrell Ford,2.0
+1983,19,Bruno Giacomelli,Toleman Hart,1.0
+1983,20,Johnny Cecotto,Theodore Ford,1.0
+1984,1,Niki Lauda,McLaren TAG,72.0
+1984,2,Alain Prost,McLaren TAG,71.5
+1984,3,Elio de Angelis,Lotus Renault,34.0
+1984,4,Michele Alboreto,Ferrari,30.5
+1984,5,Nelson Piquet,Brabham BMW,29.0
+1984,6,Rene Arnoux,Ferrari,27.0
+1984,7,Derek Warwick,Renault,23.0
+1984,8,Keke Rosberg,Williams Honda,20.5
+1984,9,Ayrton Senna,Toleman Hart,13.0
+1984,10,Nigel Mansell,Lotus Renault,13.0
+1984,11,Patrick Tambay,Renault,11.0
+1984,12,Teo Fabi,Brabham BMW,9.0
+1984,13,Riccardo Patrese,Alfa Romeo,8.0
+1984,14,Jacques Laffite,Williams Honda,5.0
+1984,15,Thierry Boutsen,Arrows BMW,5.0
+1984,16,Eddie Cheever,Alfa Romeo,3.0
+1984,17,Stefan Johansson,Toleman Hart,3.0
+1984,18,Andrea de Cesaris,Ligier Renault,3.0
+1984,19,Piercarlo Ghinzani,Osella Alfa Romeo,2.0
+1984,20,Marc Surer,Arrows BMW,1.0
+1985,1,Alain Prost,McLaren TAG,73.0
+1985,2,Michele Alboreto,Ferrari,53.0
+1985,3,Keke Rosberg,Williams Honda,40.0
+1985,4,Ayrton Senna,Lotus Renault,38.0
+1985,5,Elio de Angelis,Lotus Renault,33.0
+1985,6,Nigel Mansell,Williams Honda,31.0
+1985,7,Stefan Johansson,Ferrari,26.0
+1985,8,Nelson Piquet,Brabham BMW,21.0
+1985,9,Jacques Laffite,Ligier Renault,16.0
+1985,10,Niki Lauda,McLaren TAG,14.0
+1985,11,Thierry Boutsen,Arrows BMW,11.0
+1985,12,Patrick Tambay,Renault,11.0
+1985,13,Marc Surer,Brabham BMW,5.0
+1985,14,Derek Warwick,Renault,5.0
+1985,15,Philippe Streiff,Ligier Renault,4.0
+1985,16,Stefan Bellof,Tyrrell Renault,4.0
+1985,17,Andrea de Cesaris,Ligier Renault,3.0
+1985,18,Rene Arnoux,Ferrari,3.0
+1985,19,Ivan Capelli,Tyrrell Renault,3.0
+1985,20,Gerhard Berger,Arrows BMW,3.0
+1986,1,Alain Prost,McLaren TAG,72.0
+1986,2,Nigel Mansell,Williams Honda,70.0
+1986,3,Nelson Piquet,Williams Honda,69.0
+1986,4,Ayrton Senna,Lotus Renault,55.0
+1986,5,Stefan Johansson,Ferrari,23.0
+1986,6,Keke Rosberg,McLaren TAG,22.0
+1986,7,Gerhard Berger,Benetton BMW,17.0
+1986,8,Jacques Laffite,Ligier Renault,14.0
+1986,9,Michele Alboreto,Ferrari,14.0
+1986,10,Rene Arnoux,Ligier Renault,14.0
+1986,11,Martin Brundle,Tyrrell Renault,8.0
+1986,12,Alan Jones,Lola Ford,4.0
+1986,13,Johnny Dumfries,Lotus Renault,3.0
+1986,14,Philippe Streiff,Tyrrell Renault,3.0
+1986,15,Teo Fabi,Benetton BMW,2.0
+1986,16,Patrick Tambay,Lola Ford,2.0
+1986,17,Riccardo Patrese,Brabham BMW,2.0
+1986,18,Philippe Alliot,Ligier Renault,1.0
+1986,19,Christian Danner,Arrows BMW,1.0
+1987,1,Nelson Piquet,Williams Honda,73.0
+1987,2,Nigel Mansell,Williams Honda,61.0
+1987,3,Ayrton Senna,Lotus Honda,57.0
+1987,4,Alain Prost,McLaren TAG,46.0
+1987,5,Gerhard Berger,Ferrari,36.0
+1987,6,Stefan Johansson,McLaren TAG,30.0
+1987,7,Michele Alboreto,Ferrari,17.0
+1987,8,Thierry Boutsen,Benetton Ford,16.0
+1987,9,Teo Fabi,Benetton Ford,12.0
+1987,10,Eddie Cheever,Arrows Megatron,8.0
+1987,11,Jonathan Palmer,Tyrrell Ford,7.0
+1987,12,Satoru Nakajima,Lotus Honda,7.0
+1987,13,Riccardo Patrese,Williams Honda,6.0
+1987,14,Andrea de Cesaris,Brabham BMW,4.0
+1987,15,Philippe Streiff,Tyrrell Ford,4.0
+1987,16,Derek Warwick,Arrows Megatron,3.0
+1987,17,Philippe Alliot,Lola Ford,3.0
+1987,18,Martin Brundle,Zakspeed,2.0
+1987,19,Rene Arnoux,Ligier Megatron,1.0
+1987,20,Ivan Capelli,March Ford,1.0
+1987,21,Roberto Moreno,AGS Ford,1.0
+1988,1,Ayrton Senna,McLaren Honda,90.0
+1988,2,Alain Prost,McLaren Honda,87.0
+1988,3,Gerhard Berger,Ferrari,41.0
+1988,4,Thierry Boutsen,Benetton Ford,27.0
+1988,5,Michele Alboreto,Ferrari,24.0
+1988,6,Nelson Piquet,Lotus Honda,22.0
+1988,7,Ivan Capelli,March Judd,17.0
+1988,8,Derek Warwick,Arrows Megatron,17.0
+1988,9,Nigel Mansell,Williams Judd,12.0
+1988,10,Alessandro Nannini,Benetton Ford,12.0
+1988,11,Riccardo Patrese,Williams Judd,8.0
+1988,12,Eddie Cheever,Arrows Megatron,6.0
+1988,13,Mauricio Gugelmin,March Judd,5.0
+1988,14,Jonathan Palmer,Tyrrell Ford,5.0
+1988,15,Andrea de Cesaris,Rial Ford,3.0
+1988,16,Pierluigi Martini,Minardi Ford,1.0
+1988,17,Satoru Nakajima,Lotus Honda,1.0
+1989,1,Alain Prost,McLaren Honda,76.0
+1989,2,Ayrton Senna,McLaren Honda,60.0
+1989,3,Riccardo Patrese,Williams Renault,40.0
+1989,4,Nigel Mansell,Ferrari,38.0
+1989,5,Thierry Boutsen,Williams Renault,37.0
+1989,6,Alessandro Nannini,Benetton Ford,32.0
+1989,7,Gerhard Berger,Ferrari,21.0
+1989,8,Nelson Piquet,Lotus Judd,12.0
+1989,9,Jean Alesi,Tyrrell Ford,8.0
+1989,10,Derek Warwick,Arrows Ford,7.0
+1989,11,Stefan Johansson,Onyx Ford,6.0
+1989,11,Michele Alboreto,Lola Lamborghini,6.0
+1989,11,Eddie Cheever,Arrows Ford,6.0
+1989,14,Johnny Herbert,Tyrrell Ford,5.0
+1989,15,Pierluigi Martini,Minardi Ford,5.0
+1989,16,Andrea de Cesaris,Dallara Ford,4.0
+1989,16,Mauricio Gugelmin,March Judd,4.0
+1989,16,Stefano Modena,Brabham Judd,4.0
+1989,19,Alex Caffi,Dallara Ford,4.0
+1989,20,Martin Brundle,Brabham Judd,4.0
+1989,21,Christian Danner,Rial Ford,3.0
+1989,21,Satoru Nakajima,Lotus Judd,3.0
+1989,23,Rene Arnoux,Ligier Ford,2.0
+1989,23,Emanuele Pirro,Benetton Ford,2.0
+1989,25,Jonathan Palmer,Tyrrell Ford,2.0
+1989,26,Gabriele Tarquini,AGS Ford,1.0
+1989,26,Philippe Alliot,Lola Lamborghini,1.0
+1989,26,Olivier Grouillard,Ligier Ford,1.0
+1989,26,Luis Perez-Sala,Minardi Ford,1.0
+1990,1,Ayrton Senna,McLaren Honda,78.0
+1990,2,Alain Prost,Ferrari,71.0
+1990,3,Nelson Piquet,Benetton Ford,43.0
+1990,3,Gerhard Berger,McLaren Honda,43.0
+1990,5,Nigel Mansell,Ferrari,37.0
+1990,6,Thierry Boutsen,Williams Renault,34.0
+1990,7,Riccardo Patrese,Williams Renault,23.0
+1990,8,Alessandro Nannini,Benetton Ford,21.0
+1990,9,Jean Alesi,Tyrrell Ford,13.0
+1990,10,Ivan Capelli,Leyton House Judd,6.0
+1990,10,Roberto Moreno,Benetton Ford,6.0
+1990,12,Aguri Suzuki,Lola Lamborghini,6.0
+1990,13,Eric Bernard,Lola Lamborghini,5.0
+1990,14,Derek Warwick,Lotus Lamborghini,3.0
+1990,15,Satoru Nakajima,Tyrrell Ford,3.0
+1990,16,Alex Caffi,Arrows Ford,2.0
+1990,16,Stefano Modena,Brabham Judd,2.0
+1990,18,Mauricio Gugelmin,Leyton House Judd,1.0
+1991,1,Ayrton Senna,McLaren Honda,96.0
+1991,2,Nigel Mansell,Williams Renault,72.0
+1991,3,Riccardo Patrese,Williams Renault,53.0
+1991,4,Gerhard Berger,McLaren Honda,43.0
+1991,5,Alain Prost,Ferrari,34.0
+1991,6,Nelson Piquet,Benetton Ford,26.5
+1991,7,Jean Alesi,Ferrari,21.0
+1991,8,Stefano Modena,Tyrrell Honda,10.0
+1991,9,Andrea de Cesaris,Jordan Ford,9.0
+1991,10,Roberto Moreno,Minardi Ferrari,8.0
+1991,11,Pierluigi Martini,Minardi Ferrari,6.0
+1991,12,Jyrki Jarvilehto,Dallara Judd,4.0
+1991,12,Bertrand Gachot,Jordan Ford,4.0
+1991,12,Michael Schumacher,Benetton Ford,4.0
+1991,15,Mika Hakkinen,Lotus Judd,2.0
+1991,15,Martin Brundle,Brabham Yamaha,2.0
+1991,15,Satoru Nakajima,Tyrrell Honda,2.0
+1991,18,Julian Bailey,Lotus Judd,1.0
+1991,18,Eric Bernard,Lola Ford,1.0
+1991,18,Ivan Capelli,Leyton House Ilmor,1.0
+1991,18,Aguri Suzuki,Lola Ford,1.0
+1991,18,Emanuele Pirro,Dallara Judd,1.0
+1991,18,Mark Blundell,Brabham Yamaha,1.0
+1991,24,Gianni Morbidelli,Ferrari,0.5
+1992,1,Nigel Mansell,Williams Renault,108.0
+1992,2,Riccardo Patrese,Williams Renault,56.0
+1992,3,Michael Schumacher,Benetton Ford,53.0
+1992,4,Ayrton Senna,McLaren Honda,50.0
+1992,5,Gerhard Berger,McLaren Honda,49.0
+1992,6,Martin Brundle,Benetton Ford,38.0
+1992,7,Jean Alesi,Ferrari,18.0
+1992,8,Mika Hakkinen,Lotus Ford,11.0
+1992,9,Andrea de Cesaris,Tyrrell Ilmor,8.0
+1992,10,Michele Alboreto,Footwork Mugen Honda,6.0
+1992,11,Erik Comas,Ligier Renault,4.0
+1992,12,Karl Wendlinger,March Ilmor,3.0
+1992,12,Ivan Capelli,Ferrari,3.0
+1992,14,Thierry Boutsen,Ligier Renault,2.0
+1992,15,Pierluigi Martini,Dallara Ferrari,2.0
+1992,16,Johnny Herbert,Lotus Ford,2.0
+1992,17,Stefano Modena,Jordan Yamaha,1.0
+1992,18,Christian Fittipaldi,Minardi Lamborghini,1.0
+1992,19,Bertrand Gachot,Venturi Lamborghini,1.0
+1993,1,Alain Prost,Williams Renault,99.0
+1993,2,Ayrton Senna,McLaren Ford,73.0
+1993,3,Damon Hill,Williams Renault,69.0
+1993,4,Michael Schumacher,Benetton Ford,52.0
+1993,5,Riccardo Patrese,Benetton Ford,20.0
+1993,6,Jean Alesi,Ferrari,16.0
+1993,7,Martin Brundle,Ligier Renault,13.0
+1993,8,Gerhard Berger,Ferrari,12.0
+1993,9,Johnny Herbert,Lotus Ford,11.0
+1993,10,Mark Blundell,Ligier Renault,10.0
+1993,11,Michael Andretti,McLaren Ford,7.0
+1993,12,Karl Wendlinger,Sauber,7.0
+1993,13,Christian Fittipaldi,Minardi Ford,5.0
+1993,13,Jyrki Jarvilehto,Sauber,5.0
+1993,15,Mika Hakkinen,McLaren Ford,4.0
+1993,16,Derek Warwick,Footwork Mugen Honda,4.0
+1993,17,Philippe Alliot,Larrousse Lamborghini,2.0
+1993,17,Rubens Barrichello,Jordan Hart,2.0
+1993,19,Fabrizio Barbazza,Minardi Ford,2.0
+1993,20,Alessandro Zanardi,Lotus Ford,1.0
+1993,20,Erik Comas,Larrousse Lamborghini,1.0
+1993,20,Eddie Irvine,Jordan Hart,1.0
+1994,1,Michael Schumacher,Benetton Ford,92.0
+1994,2,Damon Hill,Williams Renault,91.0
+1994,3,Gerhard Berger,Ferrari,41.0
+1994,4,Mika Hakkinen,McLaren Peugeot,26.0
+1994,5,Jean Alesi,Ferrari,24.0
+1994,6,Rubens Barrichello,Jordan Hart,19.0
+1994,7,Martin Brundle,McLaren Peugeot,16.0
+1994,8,David Coulthard,Williams Renault,14.0
+1994,9,Nigel Mansell,Williams Renault,13.0
+1994,10,Jos Verstappen,Benetton Ford,10.0
+1994,11,Olivier Panis,Ligier Renault,9.0
+1994,12,Mark Blundell,Tyrrell Yamaha,8.0
+1994,13,Heinz-Harald Frentzen,Sauber Mercedes,7.0
+1994,14,Nicola Larini,Ferrari,6.0
+1994,15,Christian Fittipaldi,Footwork Ford,6.0
+1994,16,Eddie Irvine,Jordan Hart,6.0
+1994,17,Ukyo Katayama,Tyrrell Yamaha,5.0
+1994,18,Eric Bernard,Lotus Mugen Honda,4.0
+1994,19,Karl Wendlinger,Sauber Mercedes,4.0
+1994,20,Andrea de Cesaris,Sauber Mercedes,4.0
+1994,21,Pierluigi Martini,Minardi Ford,4.0
+1994,22,Gianni Morbidelli,Footwork Ford,3.0
+1994,23,Erik Comas,Larrousse Ford,2.0
+1994,24,Michele Alboreto,Minardi Ford,1.0
+1994,25,Jyrki Jarvilehto,Sauber Mercedes,1.0
+1995,1,Michael Schumacher,Benetton Renault,102.0
+1995,2,Damon Hill,Williams Renault,69.0
+1995,3,David Coulthard,Williams Renault,49.0
+1995,4,Johnny Herbert,Benetton Renault,45.0
+1995,5,Jean Alesi,Ferrari,42.0
+1995,6,Gerhard Berger,Ferrari,31.0
+1995,7,Mika Hakkinen,McLaren Mercedes,17.0
+1995,8,Olivier Panis,Ligier Mugen Honda,16.0
+1995,9,Heinz-Harald Frentzen,Sauber Ford,15.0
+1995,10,Mark Blundell,McLaren Mercedes,13.0
+1995,11,Rubens Barrichello,Jordan Peugeot,11.0
+1995,12,Eddie Irvine,Jordan Peugeot,10.0
+1995,13,Martin Brundle,Ligier Mugen Honda,7.0
+1995,14,Gianni Morbidelli,Footwork Hart,5.0
+1995,15,Mika Salo,Tyrrell Yamaha,5.0
+1995,16,Jean-Christophe Boullion,Sauber Ford,3.0
+1995,17,Aguri Suzuki,Ligier Mugen Honda,1.0
+1995,18,Pedro Lamy,Minardi Ford,1.0
+1996,1,Damon Hill,Williams Renault,97.0
+1996,2,Jacques Villeneuve,Williams Renault,78.0
+1996,3,Michael Schumacher,Ferrari,59.0
+1996,4,Jean Alesi,Benetton Renault,47.0
+1996,5,Mika Hakkinen,McLaren Mercedes,31.0
+1996,6,Gerhard Berger,Benetton Renault,21.0
+1996,7,David Coulthard,McLaren Mercedes,18.0
+1996,8,Rubens Barrichello,Jordan Peugeot,14.0
+1996,9,Olivier Panis,Ligier Mugen Honda,13.0
+1996,10,Eddie Irvine,Ferrari,11.0
+1996,11,Martin Brundle,Jordan Peugeot,8.0
+1996,12,Heinz-Harald Frentzen,Sauber Ford,7.0
+1996,13,Mika Salo,Tyrrell Yamaha,5.0
+1996,14,Johnny Herbert,Sauber Ford,4.0
+1996,15,Pedro Diniz,Ligier Mugen Honda,2.0
+1996,16,Jos Verstappen,Footwork Hart,1.0
+1997,1,Jacques Villeneuve,Williams Renault,81.0
+1997,,Michael Schumacher,Ferrari,78.0
+1997,2,Heinz-Harald Frentzen,Williams Renault,42.0
+1997,3,David Coulthard,McLaren Mercedes,36.0
+1997,4,Jean Alesi,Benetton Renault,36.0
+1997,5,Gerhard Berger,Benetton Renault,27.0
+1997,6,Mika Hakkinen,McLaren Mercedes,27.0
+1997,7,Eddie Irvine,Ferrari,24.0
+1997,8,Giancarlo Fisichella,Jordan Peugeot,20.0
+1997,9,Olivier Panis,Prost Mugen Honda,16.0
+1997,10,Johnny Herbert,Sauber Petronas,15.0
+1997,11,Ralf Schumacher,Jordan Peugeot,13.0
+1997,12,Damon Hill,Arrows Yamaha,7.0
+1997,13,Rubens Barrichello,Stewart Ford,6.0
+1997,14,Alexander Wurz,Benetton Renault,4.0
+1997,15,Jarno Trulli,Prost Mugen Honda,3.0
+1997,16,Mika Salo,Tyrrell Ford,2.0
+1997,17,Pedro Diniz,Arrows Yamaha,2.0
+1997,18,Shinji Nakano,Prost Mugen Honda,2.0
+1997,19,Nicola Larini,Sauber Petronas,1.0
+1998,1,Mika Hakkinen,McLaren Mercedes,100.0
+1998,2,Michael Schumacher,Ferrari,86.0
+1998,3,David Coulthard,McLaren Mercedes,56.0
+1998,4,Eddie Irvine,Ferrari,47.0
+1998,5,Jacques Villeneuve,Williams Mecachrome,21.0
+1998,6,Damon Hill,Jordan Mugen Honda,20.0
+1998,7,Heinz-Harald Frentzen,Williams Mecachrome,17.0
+1998,8,Alexander Wurz,Benetton Playlife,17.0
+1998,9,Giancarlo Fisichella,Benetton Playlife,16.0
+1998,10,Ralf Schumacher,Jordan Mugen Honda,14.0
+1998,11,Jean Alesi,Sauber Petronas,9.0
+1998,12,Rubens Barrichello,Stewart Ford,4.0
+1998,13,Mika Salo,Arrows,3.0
+1998,14,Pedro Diniz,Arrows,3.0
+1998,15,Johnny Herbert,Sauber Petronas,1.0
+1998,16,Jan Magnussen,Stewart Ford,1.0
+1998,17,Jarno Trulli,Prost Peugeot,1.0
+1998,18,Ricardo Rosset,Tyrrell Ford,0.0
+1998,19,Olivier Panis,Prost Peugeot,0.0
+1998,20,Toranosuke Takagi,Tyrrell Ford,0.0
+1998,21,Shinji Nakano,Minardi Ford,0.0
+1998,22,Esteban Tuero,Minardi Ford,0.0
+1998,23,Jos Verstappen,Stewart Ford,0.0
+1999,1,Mika Hakkinen,McLaren Mercedes,76.0
+1999,2,Eddie Irvine,Ferrari,74.0
+1999,3,Heinz-Harald Frentzen,Jordan Mugen Honda,54.0
+1999,4,David Coulthard,McLaren Mercedes,48.0
+1999,5,Michael Schumacher,Ferrari,44.0
+1999,6,Ralf Schumacher,Williams Supertec,35.0
+1999,7,Rubens Barrichello,Stewart Ford,21.0
+1999,8,Johnny Herbert,Stewart Ford,15.0
+1999,9,Giancarlo Fisichella,Benetton Playlife,13.0
+1999,10,Mika Salo,Ferrari,10.0
+1999,11,Jarno Trulli,Prost Peugeot,7.0
+1999,12,Damon Hill,Jordan Mugen Honda,7.0
+1999,13,Alexander Wurz,Benetton Playlife,3.0
+1999,14,Pedro Diniz,Sauber Petronas,3.0
+1999,15,Olivier Panis,Prost Peugeot,2.0
+1999,16,Jean Alesi,Sauber Petronas,2.0
+1999,17,Pedro de la Rosa,Arrows,1.0
+1999,18,Marc Gene,Minardi Ford,1.0
+2000,1,Michael Schumacher,Ferrari,108.0
+2000,2,Mika Hakkinen,McLaren Mercedes,89.0
+2000,3,David Coulthard,McLaren Mercedes,73.0
+2000,4,Rubens Barrichello,Ferrari,62.0
+2000,5,Ralf Schumacher,Williams BMW,24.0
+2000,6,Giancarlo Fisichella,Benetton Playlife,18.0
+2000,7,Jacques Villeneuve,BAR Honda,17.0
+2000,8,Jenson Button,Williams BMW,12.0
+2000,9,Heinz-Harald Frentzen,Jordan Mugen Honda,11.0
+2000,10,Jarno Trulli,Jordan Mugen Honda,6.0
+2000,11,Mika Salo,Sauber Petronas,6.0
+2000,12,Jos Verstappen,Arrows Supertec,5.0
+2000,13,Eddie Irvine,Jaguar Cosworth,4.0
+2000,14,Ricardo Zonta,BAR Honda,3.0
+2000,15,Alexander Wurz,Benetton Playlife,2.0
+2000,16,Pedro de la Rosa,Arrows Supertec,2.0
+2000,17,Pedro Diniz,Sauber Petronas,0.0
+2000,18,Johnny Herbert,Jaguar Cosworth,0.0
+2000,19,Marc Gene,Minardi Fondmetal,0.0
+2000,20,Gaston Mazzacane,Minardi Fondmetal,0.0
+2000,21,Nick Heidfeld,Prost Peugeot,0.0
+2000,22,Jean Alesi,Prost Peugeot,0.0
+2000,23,Luciano Burti,Jaguar Cosworth,0.0
+2001,1,Michael Schumacher,Ferrari,123.0
+2001,2,David Coulthard,McLaren Mercedes,65.0
+2001,3,Rubens Barrichello,Ferrari,56.0
+2001,4,Ralf Schumacher,Williams BMW,49.0
+2001,5,Mika Hakkinen,McLaren Mercedes,37.0
+2001,6,Juan Pablo Montoya,Williams BMW,31.0
+2001,7,Jacques Villeneuve,BAR Honda,12.0
+2001,8,Nick Heidfeld,Sauber Petronas,12.0
+2001,9,Jarno Trulli,Jordan Honda,12.0
+2001,10,Kimi Räikkönen,Sauber Petronas,9.0
+2001,11,Giancarlo Fisichella,Benetton Renault,8.0
+2001,12,Eddie Irvine,Jaguar Cosworth,6.0
+2001,13,Heinz-Harald Frentzen,Prost Acer,6.0
+2001,14,Olivier Panis,BAR Honda,5.0
+2001,15,Jean Alesi,Jordan Honda,5.0
+2001,16,Pedro de la Rosa,Jaguar Cosworth,3.0
+2001,17,Jenson Button,Benetton Renault,2.0
+2001,18,Jos Verstappen,Arrows Asiatech,1.0
+2002,1,Michael Schumacher,Ferrari,144.0
+2002,2,Rubens Barrichello,Ferrari,77.0
+2002,3,Juan Pablo Montoya,Williams BMW,50.0
+2002,4,Ralf Schumacher,Williams BMW,42.0
+2002,5,David Coulthard,McLaren Mercedes,41.0
+2002,6,Kimi Räikkönen,McLaren Mercedes,24.0
+2002,7,Jenson Button,Renault,14.0
+2002,8,Jarno Trulli,Renault,9.0
+2002,9,Eddie Irvine,Jaguar Cosworth,8.0
+2002,10,Nick Heidfeld,Sauber Petronas,7.0
+2002,11,Giancarlo Fisichella,Jordan Honda,7.0
+2002,12,Jacques Villeneuve,BAR Honda,4.0
+2002,13,Felipe Massa,Sauber Petronas,4.0
+2002,14,Olivier Panis,BAR Honda,3.0
+2002,15,Takuma Sato,Jordan Honda,2.0
+2002,16,Mark Webber,Minardi Asiatech,2.0
+2002,17,Mika Salo,Toyota,2.0
+2002,18,Heinz-Harald Frentzen,Sauber Petronas,2.0
+2002,19,Allan McNish,Toyota,0.0
+2002,20,Alex Yoong,Minardi Asiatech,0.0
+2002,21,Pedro de la Rosa,Jaguar Cosworth,0.0
+2002,22,Enrique Bernoldi,Arrows Cosworth,0.0
+2003,1,Michael Schumacher,Ferrari,93.0
+2003,2,Kimi Räikkönen,McLaren Mercedes,91.0
+2003,3,Juan Pablo Montoya,Williams BMW,82.0
+2003,4,Rubens Barrichello,Ferrari,65.0
+2003,5,Ralf Schumacher,Williams BMW,58.0
+2003,6,Fernando Alonso,Renault,55.0
+2003,7,David Coulthard,McLaren Mercedes,51.0
+2003,8,Jarno Trulli,Renault,33.0
+2003,9,Jenson Button,BAR Honda,17.0
+2003,10,Mark Webber,Jaguar Cosworth,17.0
+2003,11,Heinz-Harald Frentzen,Sauber Petronas,13.0
+2003,12,Giancarlo Fisichella,Jordan Ford,12.0
+2003,13,Cristiano da Matta,Toyota,10.0
+2003,14,Nick Heidfeld,Sauber Petronas,6.0
+2003,15,Olivier Panis,Toyota,6.0
+2003,16,Jacques Villeneuve,BAR Honda,6.0
+2003,17,Marc Gene,Williams BMW,4.0
+2003,18,Takuma Sato,BAR Honda,3.0
+2003,19,Ralph Firman,Jordan Ford,1.0
+2003,20,Justin Wilson,Jaguar Cosworth,1.0
+2003,21,Antonio Pizzonia,Jaguar Cosworth,0.0
+2003,22,Jos Verstappen,Minardi Cosworth,0.0
+2003,23,Nicolas Kiesa,Minardi Cosworth,0.0
+2003,24,Zsolt Baumgartner,Jordan Ford,0.0
+2004,1,Michael Schumacher,Ferrari,148.0
+2004,2,Rubens Barrichello,Ferrari,114.0
+2004,3,Jenson Button,BAR Honda,85.0
+2004,4,Fernando Alonso,Renault,59.0
+2004,5,Juan Pablo Montoya,Williams BMW,58.0
+2004,6,Jarno Trulli,Toyota,46.0
+2004,7,Kimi Räikkönen,McLaren Mercedes,45.0
+2004,8,Takuma Sato,BAR Honda,34.0
+2004,9,Ralf Schumacher,Williams BMW,24.0
+2004,10,David Coulthard,McLaren Mercedes,24.0
+2004,11,Giancarlo Fisichella,Sauber Petronas,22.0
+2004,12,Felipe Massa,Sauber Petronas,12.0
+2004,13,Mark Webber,Jaguar Cosworth,7.0
+2004,14,Olivier Panis,Toyota,6.0
+2004,15,Antonio Pizzonia,Williams BMW,6.0
+2004,16,Christian Klien,Jaguar Cosworth,3.0
+2004,17,Cristiano da Matta,Toyota,3.0
+2004,18,Nick Heidfeld,Jordan Ford,3.0
+2004,19,Timo Glock,Jordan Ford,2.0
+2004,20,Zsolt Baumgartner,Minardi Cosworth,1.0
+2004,21,Jacques Villeneuve,Renault,0.0
+2004,22,Ricardo Zonta,Toyota,0.0
+2004,23,Marc Gene,Williams BMW,0.0
+2004,24,Giorgio Pantano,Jordan Ford,0.0
+2004,25,Gianmaria Bruni,Minardi Cosworth,0.0
+2005,1,Fernando Alonso,Renault,133.0
+2005,2,Kimi Räikkönen,McLaren Mercedes,112.0
+2005,3,Michael Schumacher,Ferrari,62.0
+2005,4,Juan Pablo Montoya,McLaren Mercedes,60.0
+2005,5,Giancarlo Fisichella,Renault,58.0
+2005,6,Ralf Schumacher,Toyota,45.0
+2005,7,Jarno Trulli,Toyota,43.0
+2005,8,Rubens Barrichello,Ferrari,38.0
+2005,9,Jenson Button,BAR Honda,37.0
+2005,10,Mark Webber,Williams BMW,36.0
+2005,11,Nick Heidfeld,Williams BMW,28.0
+2005,12,David Coulthard,RBR Cosworth,24.0
+2005,13,Felipe Massa,Sauber Petronas,11.0
+2005,14,Jacques Villeneuve,Sauber Petronas,9.0
+2005,15,Christian Klien,RBR Cosworth,9.0
+2005,16,Tiago Monteiro,Jordan Toyota,7.0
+2005,17,Alexander Wurz,McLaren Mercedes,6.0
+2005,18,Narain Karthikeyan,Jordan Toyota,5.0
+2005,19,Christijan Albers,Minardi Cosworth,4.0
+2005,20,Pedro de la Rosa,McLaren Mercedes,4.0
+2005,21,Patrick Friesacher,Minardi Cosworth,3.0
+2005,22,Antonio Pizzonia,Williams BMW,2.0
+2005,23,Takuma Sato,BAR Honda,1.0
+2005,24,Vitantonio Liuzzi,RBR Cosworth,1.0
+2005,25,Robert Doornbos,Minardi Cosworth,0.0
+2006,1,Fernando Alonso,Renault,134.0
+2006,2,Michael Schumacher,Ferrari,121.0
+2006,3,Felipe Massa,Ferrari,80.0
+2006,4,Giancarlo Fisichella,Renault,72.0
+2006,5,Kimi Räikkönen,McLaren Mercedes,65.0
+2006,6,Jenson Button,Honda,56.0
+2006,7,Rubens Barrichello,Honda,30.0
+2006,8,Juan Pablo Montoya,McLaren Mercedes,26.0
+2006,9,Nick Heidfeld,Sauber BMW,23.0
+2006,10,Ralf Schumacher,Toyota,20.0
+2006,11,Pedro de la Rosa,McLaren Mercedes,19.0
+2006,12,Jarno Trulli,Toyota,15.0
+2006,13,David Coulthard,RBR Ferrari,14.0
+2006,14,Mark Webber,Williams Cosworth,7.0
+2006,15,Jacques Villeneuve,Sauber BMW,7.0
+2006,16,Robert Kubica,Sauber BMW,6.0
+2006,17,Nico Rosberg,Williams Cosworth,4.0
+2006,18,Christian Klien,RBR Ferrari,2.0
+2006,19,Vitantonio Liuzzi,STR Cosworth,1.0
+2006,20,Scott Speed,STR Cosworth,0.0
+2006,21,Tiago Monteiro,MF1 Toyota,0.0
+2006,22,Christijan Albers,MF1 Toyota,0.0
+2006,23,Takuma Sato,Super Aguri Honda,0.0
+2006,24,Robert Doornbos,RBR Ferrari,0.0
+2006,25,Yuji Ide,Super Aguri Honda,0.0
+2006,26,Sakon Yamamoto,Super Aguri Honda,0.0
+2006,27,Franck Montagny,Super Aguri Honda,0.0
+2007,1,Kimi Räikkönen,Ferrari,110.0
+2007,2,Lewis Hamilton,McLaren Mercedes,109.0
+2007,3,Fernando Alonso,McLaren Mercedes,109.0
+2007,4,Felipe Massa,Ferrari,94.0
+2007,5,Nick Heidfeld,Sauber BMW,61.0
+2007,6,Robert Kubica,Sauber BMW,39.0
+2007,7,Heikki Kovalainen,Renault,30.0
+2007,8,Giancarlo Fisichella,Renault,21.0
+2007,9,Nico Rosberg,Williams Toyota,20.0
+2007,10,David Coulthard,Red Bull Renault,14.0
+2007,11,Alexander Wurz,Williams Toyota,13.0
+2007,12,Mark Webber,Red Bull Renault,10.0
+2007,13,Jarno Trulli,Toyota,8.0
+2007,14,Sebastian Vettel,STR Ferrari,6.0
+2007,15,Jenson Button,Honda,6.0
+2007,16,Ralf Schumacher,Toyota,5.0
+2007,17,Takuma Sato,Super Aguri Honda,4.0
+2007,18,Vitantonio Liuzzi,STR Ferrari,3.0
+2007,19,Adrian Sutil,Spyker Ferrari,1.0
+2007,20,Rubens Barrichello,Honda,0.0
+2007,21,Scott Speed,STR Ferrari,0.0
+2007,22,Kazuki Nakajima,Williams Toyota,0.0
+2007,23,Anthony Davidson,Super Aguri Honda,0.0
+2007,24,Sakon Yamamoto,Spyker Ferrari,0.0
+2007,25,Christijan Albers,Spyker Ferrari,0.0
+2008,1,Lewis Hamilton,McLaren Mercedes,98.0
+2008,2,Felipe Massa,Ferrari,97.0
+2008,3,Kimi Räikkönen,Ferrari,75.0
+2008,4,Robert Kubica,Sauber BMW,75.0
+2008,5,Fernando Alonso,Renault,61.0
+2008,6,Nick Heidfeld,Sauber BMW,60.0
+2008,7,Heikki Kovalainen,McLaren Mercedes,53.0
+2008,8,Sebastian Vettel,STR Ferrari,35.0
+2008,9,Jarno Trulli,Toyota,31.0
+2008,10,Timo Glock,Toyota,25.0
+2008,11,Mark Webber,Red Bull Renault,21.0
+2008,12,Nelson Piquet,Renault,19.0
+2008,13,Nico Rosberg,Williams Toyota,17.0
+2008,14,Rubens Barrichello,Honda,11.0
+2008,15,Kazuki Nakajima,Williams Toyota,9.0
+2008,16,David Coulthard,Red Bull Renault,8.0
+2008,17,Sebastien Bourdais,STR Ferrari,4.0
+2008,18,Jenson Button,Honda,3.0
+2008,19,Giancarlo Fisichella,Force India Ferrari,0.0
+2008,20,Adrian Sutil,Force India Ferrari,0.0
+2008,21,Takuma Sato,Super Aguri Honda,0.0
+2008,22,Anthony Davidson,Super Aguri Honda,0.0
+2009,1,Jenson Button,Brawn Mercedes,95.0
+2009,2,Sebastian Vettel,RBR Renault,84.0
+2009,3,Rubens Barrichello,Brawn Mercedes,77.0
+2009,4,Mark Webber,RBR Renault,69.5
+2009,5,Lewis Hamilton,McLaren Mercedes,49.0
+2009,6,Kimi Räikkönen,Ferrari,48.0
+2009,7,Nico Rosberg,Williams Toyota,34.5
+2009,8,Jarno Trulli,Toyota,32.5
+2009,9,Fernando Alonso,Renault,26.0
+2009,10,Timo Glock,Toyota,24.0
+2009,11,Felipe Massa,Ferrari,22.0
+2009,12,Heikki Kovalainen,McLaren Mercedes,22.0
+2009,13,Nick Heidfeld,Sauber BMW,19.0
+2009,14,Robert Kubica,Sauber BMW,17.0
+2009,15,Giancarlo Fisichella,Ferrari,8.0
+2009,16,Sebastien Buemi,STR Ferrari,6.0
+2009,17,Adrian Sutil,Force India Mercedes,5.0
+2009,18,Kamui Kobayashi,Toyota,3.0
+2009,19,Sebastien Bourdais,STR Ferrari,2.0
+2009,20,Kazuki Nakajima,Williams Toyota,0.0
+2009,21,Nelson Piquet,Renault,0.0
+2009,22,Vitantonio Liuzzi,Force India Mercedes,0.0
+2009,23,Romain Grosjean,Renault,0.0
+2009,24,Jaime Alguersuari,STR Ferrari,0.0
+2009,25,Luca Badoer,Ferrari,0.0
+2010,1,Sebastian Vettel,RBR Renault,256.0
+2010,2,Fernando Alonso,Ferrari,252.0
+2010,3,Mark Webber,RBR Renault,242.0
+2010,4,Lewis Hamilton,McLaren Mercedes,240.0
+2010,5,Jenson Button,McLaren Mercedes,214.0
+2010,6,Felipe Massa,Ferrari,144.0
+2010,7,Nico Rosberg,Mercedes,142.0
+2010,8,Robert Kubica,Renault,136.0
+2010,9,Michael Schumacher,Mercedes,72.0
+2010,10,Rubens Barrichello,Williams Cosworth,47.0
+2010,11,Adrian Sutil,Force India Mercedes,47.0
+2010,12,Kamui Kobayashi,Sauber Ferrari,32.0
+2010,13,Vitaly Petrov,Renault,27.0
+2010,14,Nico Hulkenberg,Williams Cosworth,22.0
+2010,15,Vitantonio Liuzzi,Force India Mercedes,21.0
+2010,16,Sebastien Buemi,STR Ferrari,8.0
+2010,17,Pedro de la Rosa,Sauber Ferrari,6.0
+2010,18,Nick Heidfeld,Sauber Ferrari,6.0
+2010,19,Jaime Alguersuari,STR Ferrari,5.0
+2010,20,Heikki Kovalainen,Lotus Cosworth,0.0
+2010,21,Jarno Trulli,Lotus Cosworth,0.0
+2010,22,Karun Chandhok,HRT Cosworth,0.0
+2010,23,Bruno Senna,HRT Cosworth,0.0
+2010,24,Lucas di Grassi,Virgin Cosworth,0.0
+2010,25,Timo Glock,Virgin Cosworth,0.0
+2010,26,Sakon Yamamoto,HRT Cosworth,0.0
+2010,27,Christian Klien,HRT Cosworth,0.0
+2011,1,Sebastian Vettel,Red Bull Racing Renault,392.0
+2011,2,Jenson Button,McLaren Mercedes,270.0
+2011,3,Mark Webber,Red Bull Racing Renault,258.0
+2011,4,Fernando Alonso,Ferrari,257.0
+2011,5,Lewis Hamilton,McLaren Mercedes,227.0
+2011,6,Felipe Massa,Ferrari,118.0
+2011,7,Nico Rosberg,Mercedes,89.0
+2011,8,Michael Schumacher,Mercedes,76.0
+2011,9,Adrian Sutil,Force India Mercedes,42.0
+2011,10,Vitaly Petrov,Renault,37.0
+2011,11,Nick Heidfeld,Renault,34.0
+2011,12,Kamui Kobayashi,Sauber Ferrari,30.0
+2011,13,Paul di Resta,Force India Mercedes,27.0
+2011,14,Jaime Alguersuari,STR Ferrari,26.0
+2011,15,Sebastien Buemi,STR Ferrari,15.0
+2011,16,Sergio Perez,Sauber Ferrari,14.0
+2011,17,Rubens Barrichello,Williams Cosworth,4.0
+2011,18,Bruno Senna,Renault,2.0
+2011,19,Pastor Maldonado,Williams Cosworth,1.0
+2011,20,Pedro de la Rosa,Sauber Ferrari,0.0
+2011,21,Jarno Trulli,Lotus Renault,0.0
+2011,22,Heikki Kovalainen,Lotus Renault,0.0
+2011,23,Vitantonio Liuzzi,HRT Cosworth,0.0
+2011,24,Jerome d'Ambrosio,Virgin Cosworth,0.0
+2011,25,Timo Glock,Virgin Cosworth,0.0
+2011,26,Narain Karthikeyan,HRT Cosworth,0.0
+2011,27,Daniel Ricciardo,HRT Cosworth,0.0
+2011,28,Karun Chandhok,Lotus Renault,0.0
+2012,1,Sebastian Vettel,Red Bull Racing Renault,281.0
+2012,2,Fernando Alonso,Ferrari,278.0
+2012,3,Kimi Räikkönen,Lotus Renault,207.0
+2012,4,Lewis Hamilton,McLaren Mercedes,190.0
+2012,5,Jenson Button,McLaren Mercedes,188.0
+2012,6,Mark Webber,Red Bull Racing Renault,179.0
+2012,7,Felipe Massa,Ferrari,122.0
+2012,8,Romain Grosjean,Lotus Renault,96.0
+2012,9,Nico Rosberg,Mercedes,93.0
+2012,10,Sergio Perez,Sauber Ferrari,66.0
+2012,11,Nico Hulkenberg,Force India Mercedes,63.0
+2012,12,Kamui Kobayashi,Sauber Ferrari,60.0
+2012,13,Michael Schumacher,Mercedes,49.0
+2012,14,Paul di Resta,Force India Mercedes,46.0
+2012,15,Pastor Maldonado,Williams Renault,45.0
+2012,16,Bruno Senna,Williams Renault,31.0
+2012,17,Jean-Eric Vergne,STR Ferrari,16.0
+2012,18,Daniel Ricciardo,STR Ferrari,10.0
+2012,19,Vitaly Petrov,Caterham Renault,0.0
+2012,20,Timo Glock,Marussia Cosworth,0.0
+2012,21,Charles Pic,Marussia Cosworth,0.0
+2012,22,Heikki Kovalainen,Caterham Renault,0.0
+2012,23,Jerome d'Ambrosio,Lotus Renault,0.0
+2012,24,Narain Karthikeyan,HRT Cosworth,0.0
+2012,25,Pedro de la Rosa,HRT Cosworth,0.0
+2013,1,Sebastian Vettel,Red Bull Racing Renault,397.0
+2013,2,Fernando Alonso,Ferrari,242.0
+2013,3,Mark Webber,Red Bull Racing Renault,199.0
+2013,4,Lewis Hamilton,Mercedes,189.0
+2013,5,Kimi Räikkönen,Lotus Renault,183.0
+2013,6,Nico Rosberg,Mercedes,171.0
+2013,7,Romain Grosjean,Lotus Renault,132.0
+2013,8,Felipe Massa,Ferrari,112.0
+2013,9,Jenson Button,McLaren Mercedes,73.0
+2013,10,Nico Hulkenberg,Sauber Ferrari,51.0
+2013,11,Sergio Perez,McLaren Mercedes,49.0
+2013,12,Paul di Resta,Force India Mercedes,48.0
+2013,13,Adrian Sutil,Force India Mercedes,29.0
+2013,14,Daniel Ricciardo,STR Ferrari,20.0
+2013,15,Jean-Eric Vergne,STR Ferrari,13.0
+2013,16,Esteban Gutierrez,Sauber Ferrari,6.0
+2013,17,Valtteri Bottas,Williams Renault,4.0
+2013,18,Pastor Maldonado,Williams Renault,1.0
+2013,19,Jules Bianchi,Marussia Cosworth,0.0
+2013,20,Charles Pic,Caterham Renault,0.0
+2013,21,Heikki Kovalainen,Lotus Renault,0.0
+2013,22,Giedo van der Garde,Caterham Renault,0.0
+2013,23,Max Chilton,Marussia Cosworth,0.0
+2014,1,Lewis Hamilton,Mercedes,384.0
+2014,2,Nico Rosberg,Mercedes,317.0
+2014,3,Daniel Ricciardo,Red Bull Racing Renault,238.0
+2014,4,Valtteri Bottas,Williams Mercedes,186.0
+2014,5,Sebastian Vettel,Red Bull Racing Renault,167.0
+2014,6,Fernando Alonso,Ferrari,161.0
+2014,7,Felipe Massa,Williams Mercedes,134.0
+2014,8,Jenson Button,McLaren Mercedes,126.0
+2014,9,Nico Hulkenberg,Force India Mercedes,96.0
+2014,10,Sergio Perez,Force India Mercedes,59.0
+2014,11,Kevin Magnussen,McLaren Mercedes,55.0
+2014,12,Kimi Räikkönen,Ferrari,55.0
+2014,13,Jean-Eric Vergne,STR Renault,22.0
+2014,14,Romain Grosjean,Lotus Renault,8.0
+2014,15,Daniil Kvyat,STR Renault,8.0
+2014,16,Pastor Maldonado,Lotus Renault,2.0
+2014,17,Jules Bianchi,Marussia Ferrari,2.0
+2014,18,Adrian Sutil,Sauber Ferrari,0.0
+2014,19,Marcus Ericsson,Caterham Renault,0.0
+2014,20,Esteban Gutierrez,Sauber Ferrari,0.0
+2014,21,Max Chilton,Marussia Ferrari,0.0
+2014,22,Kamui Kobayashi,Caterham Renault,0.0
+2014,23,Will Stevens,Caterham Renault,0.0
+2015,1,Lewis Hamilton,Mercedes,381.0
+2015,2,Nico Rosberg,Mercedes,322.0
+2015,3,Sebastian Vettel,Ferrari,278.0
+2015,4,Kimi Räikkönen,Ferrari,150.0
+2015,5,Valtteri Bottas,Williams Mercedes,136.0
+2015,6,Felipe Massa,Williams Mercedes,121.0
+2015,7,Daniil Kvyat,Red Bull Racing Renault,95.0
+2015,8,Daniel Ricciardo,Red Bull Racing Renault,92.0
+2015,9,Sergio Perez,Force India Mercedes,78.0
+2015,10,Nico Hulkenberg,Force India Mercedes,58.0
+2015,11,Romain Grosjean,Lotus Mercedes,51.0
+2015,12,Max Verstappen,STR Renault,49.0
+2015,13,Felipe Nasr,Sauber Ferrari,27.0
+2015,14,Pastor Maldonado,Lotus Mercedes,27.0
+2015,15,Carlos Sainz,STR Renault,18.0
+2015,16,Jenson Button,McLaren Honda,16.0
+2015,17,Fernando Alonso,McLaren Honda,11.0
+2015,18,Marcus Ericsson,Sauber Ferrari,9.0
+2015,19,Roberto Merhi,Marussia Ferrari,0.0
+2015,20,Alexander Rossi,Marussia Ferrari,0.0
+2015,21,Will Stevens,Marussia Ferrari,0.0
+2016,1,Nico Rosberg,Mercedes,385.0
+2016,2,Lewis Hamilton,Mercedes,380.0
+2016,3,Daniel Ricciardo,Red Bull Racing TAG Heuer,256.0
+2016,4,Sebastian Vettel,Ferrari,212.0
+2016,5,Max Verstappen,Red Bull Racing TAG Heuer,204.0
+2016,6,Kimi Räikkönen,Ferrari,186.0
+2016,7,Sergio Perez,Force India Mercedes,101.0
+2016,8,Valtteri Bottas,Williams Mercedes,85.0
+2016,9,Nico Hulkenberg,Force India Mercedes,72.0
+2016,10,Fernando Alonso,McLaren Honda,54.0
+2016,11,Felipe Massa,Williams Mercedes,53.0
+2016,12,Carlos Sainz,Toro Rosso Ferrari,46.0
+2016,13,Romain Grosjean,Haas Ferrari,29.0
+2016,14,Daniil Kvyat,Toro Rosso Ferrari,25.0
+2016,15,Jenson Button,McLaren Honda,21.0
+2016,16,Kevin Magnussen,Renault,7.0
+2016,17,Felipe Nasr,Sauber Ferrari,2.0
+2016,18,Jolyon Palmer,Renault,1.0
+2016,19,Pascal Wehrlein,MRT Mercedes,1.0
+2016,20,Stoffel Vandoorne,McLaren Honda,1.0
+2016,21,Esteban Gutierrez,Haas Ferrari,0.0
+2016,22,Marcus Ericsson,Sauber Ferrari,0.0
+2016,23,Esteban Ocon,MRT Mercedes,0.0
+2016,24,Rio Haryanto,MRT Mercedes,0.0
+2017,1,Lewis Hamilton,Mercedes,363.0
+2017,2,Sebastian Vettel,Ferrari,317.0
+2017,3,Valtteri Bottas,Mercedes,305.0
+2017,4,Kimi Räikkönen,Ferrari,205.0
+2017,5,Daniel Ricciardo,Red Bull Racing TAG Heuer,200.0
+2017,6,Max Verstappen,Red Bull Racing TAG Heuer,168.0
+2017,7,Sergio Perez,Force India Mercedes,100.0
+2017,8,Esteban Ocon,Force India Mercedes,87.0
+2017,9,Carlos Sainz,Renault,54.0
+2017,10,Nico Hulkenberg,Renault,43.0
+2017,11,Felipe Massa,Williams Mercedes,43.0
+2017,12,Lance Stroll,Williams Mercedes,40.0
+2017,13,Romain Grosjean,Haas Ferrari,28.0
+2017,14,Kevin Magnussen,Haas Ferrari,19.0
+2017,15,Fernando Alonso,McLaren Honda,17.0
+2017,16,Stoffel Vandoorne,McLaren Honda,13.0
+2017,17,Jolyon Palmer,Renault,8.0
+2017,18,Pascal Wehrlein,Sauber Ferrari,5.0
+2017,19,Daniil Kvyat,Toro Rosso,5.0
+2017,20,Marcus Ericsson,Sauber Ferrari,0.0
+2017,21,Pierre Gasly,Toro Rosso,0.0
+2017,22,Antonio Giovinazzi,Sauber Ferrari,0.0
+2017,23,Brendon Hartley,Toro Rosso,0.0
+2018,1,Lewis Hamilton,Mercedes,408.0
+2018,2,Sebastian Vettel,Ferrari,320.0
+2018,3,Kimi Räikkönen,Ferrari,251.0
+2018,4,Max Verstappen,Red Bull Racing TAG Heuer,249.0
+2018,5,Valtteri Bottas,Mercedes,247.0
+2018,6,Daniel Ricciardo,Red Bull Racing TAG Heuer,170.0
+2018,7,Nico Hulkenberg,Renault,69.0
+2018,8,Sergio Perez,Force India Mercedes,62.0
+2018,9,Kevin Magnussen,Haas Ferrari,56.0
+2018,10,Carlos Sainz,Renault,53.0
+2018,11,Fernando Alonso,McLaren Renault,50.0
+2018,12,Esteban Ocon,Force India Mercedes,49.0
+2018,13,Charles Leclerc,Sauber Ferrari,39.0
+2018,14,Romain Grosjean,Haas Ferrari,37.0
+2018,15,Pierre Gasly,Scuderia Toro Rosso Honda,29.0
+2018,16,Stoffel Vandoorne,McLaren Renault,12.0
+2018,17,Marcus Ericsson,Sauber Ferrari,9.0
+2018,18,Lance Stroll,Williams Mercedes,6.0
+2018,19,Brendon Hartley,Scuderia Toro Rosso Honda,4.0
+2018,20,Sergey Sirotkin,Williams Mercedes,1.0
+2019,1,Lewis Hamilton,Mercedes,413.0
+2019,2,Valtteri Bottas,Mercedes,326.0
+2019,3,Max Verstappen,Red Bull Racing Honda,278.0
+2019,4,Charles Leclerc,Ferrari,264.0
+2019,5,Sebastian Vettel,Ferrari,240.0
+2019,6,Carlos Sainz,McLaren Renault,96.0
+2019,7,Pierre Gasly,Scuderia Toro Rosso Honda,95.0
+2019,8,Alexander Albon,Red Bull Racing Honda,92.0
+2019,9,Daniel Ricciardo,Renault,54.0
+2019,10,Sergio Perez,Racing Point BWT Mercedes,52.0
+2019,11,Lando Norris,McLaren Renault,49.0
+2019,12,Kimi Räikkönen,Alfa Romeo Racing Ferrari,43.0
+2019,13,Daniil Kvyat,Scuderia Toro Rosso Honda,37.0
+2019,14,Nico Hulkenberg,Renault,37.0
+2019,15,Lance Stroll,Racing Point BWT Mercedes,21.0
+2019,16,Kevin Magnussen,Haas Ferrari,20.0
+2019,17,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,14.0
+2019,18,Romain Grosjean,Haas Ferrari,8.0
+2019,19,Robert Kubica,Williams Mercedes,1.0
+2019,20,George Russell,Williams Mercedes,0.0
+2020,1,Lewis Hamilton,Mercedes,347.0
+2020,2,Valtteri Bottas,Mercedes,223.0
+2020,3,Max Verstappen,Red Bull Racing Honda,214.0
+2020,4,Sergio Perez,Racing Point BWT Mercedes,125.0
+2020,5,Daniel Ricciardo,Renault,119.0
+2020,6,Carlos Sainz,McLaren Renault,105.0
+2020,7,Alexander Albon,Red Bull Racing Honda,105.0
+2020,8,Charles Leclerc,Ferrari,98.0
+2020,9,Lando Norris,McLaren Renault,97.0
+2020,10,Pierre Gasly,AlphaTauri Honda,75.0
+2020,11,Lance Stroll,Racing Point BWT Mercedes,75.0
+2020,12,Esteban Ocon,Renault,62.0
+2020,13,Sebastian Vettel,Ferrari,33.0
+2020,14,Daniil Kvyat,AlphaTauri Honda,32.0
+2020,15,Nico Hulkenberg,Racing Point BWT Mercedes,10.0
+2020,16,Kimi Räikkönen,Alfa Romeo Racing Ferrari,4.0
+2020,17,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,4.0
+2020,18,George Russell,Williams Mercedes,3.0
+2020,19,Romain Grosjean,Haas Ferrari,2.0
+2020,20,Kevin Magnussen,Haas Ferrari,1.0
+2020,21,Nicholas Latifi,Williams Mercedes,0.0
+2020,22,Jack Aitken,Williams Mercedes,0.0
+2020,23,Pietro Fittipaldi,Haas Ferrari,0.0
+2021,1,Max Verstappen,Red Bull Racing Honda,395.5
+2021,2,Lewis Hamilton,Mercedes,387.5
+2021,3,Valtteri Bottas,Mercedes,226.0
+2021,4,Sergio Perez,Red Bull Racing Honda,190.0
+2021,5,Carlos Sainz,Ferrari,164.5
+2021,6,Lando Norris,McLaren Mercedes,160.0
+2021,7,Charles Leclerc,Ferrari,159.0
+2021,8,Daniel Ricciardo,McLaren Mercedes,115.0
+2021,9,Pierre Gasly,AlphaTauri Honda,110.0
+2021,10,Fernando Alonso,Alpine Renault,81.0
+2021,11,Esteban Ocon,Alpine Renault,74.0
+2021,12,Sebastian Vettel,Aston Martin Mercedes,43.0
+2021,13,Lance Stroll,Aston Martin Mercedes,34.0
+2021,14,Yuki Tsunoda,AlphaTauri Honda,32.0
+2021,15,George Russell,Williams Mercedes,16.0
+2021,16,Kimi Räikkönen,Alfa Romeo Racing Ferrari,10.0
+2021,17,Nicholas Latifi,Williams Mercedes,7.0
+2021,18,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,3.0
+2021,19,Mick Schumacher,Haas Ferrari,0.0
+2021,20,Robert Kubica,Alfa Romeo Racing Ferrari,0.0
+2021,21,Nikita Mazepin,Haas Ferrari,0.0
+2022,1,Max Verstappen,Red Bull Racing RBPT,454.0
+2022,2,Charles Leclerc,Ferrari,308.0
+2022,3,Sergio Perez,Red Bull Racing RBPT,305.0
+2022,4,George Russell,Mercedes,275.0
+2022,5,Carlos Sainz,Ferrari,246.0
+2022,6,Lewis Hamilton,Mercedes,240.0
+2022,7,Lando Norris,McLaren Mercedes,122.0
+2022,8,Esteban Ocon,Alpine Renault,92.0
+2022,9,Fernando Alonso,Alpine Renault,81.0
+2022,10,Valtteri Bottas,Alfa Romeo Ferrari,49.0
+2022,11,Daniel Ricciardo,McLaren Mercedes,37.0
+2022,12,Sebastian Vettel,Aston Martin Aramco Mercedes,37.0
+2022,13,Kevin Magnussen,Haas Ferrari,25.0
+2022,14,Pierre Gasly,AlphaTauri RBPT,23.0
+2022,15,Lance Stroll,Aston Martin Aramco Mercedes,18.0
+2022,16,Mick Schumacher,Haas Ferrari,12.0
+2022,17,Yuki Tsunoda,AlphaTauri RBPT,12.0
+2022,18,Zhou Guanyu,Alfa Romeo Ferrari,6.0
+2022,19,Alexander Albon,Williams Mercedes,4.0
+2022,20,Nicholas Latifi,Williams Mercedes,2.0
+2022,21,Nyck De Vries,Williams Mercedes,2.0
+2022,22,Nico Hulkenberg,Aston Martin Aramco Mercedes,0.0
+2023,1,Max Verstappen,Red Bull Racing Honda RBPT,575.0
+2023,2,Sergio Perez,Red Bull Racing Honda RBPT,285.0
+2023,3,Lewis Hamilton,Mercedes,234.0
+2023,4,Fernando Alonso,Aston Martin Aramco Mercedes,206.0
+2023,5,Charles Leclerc,Ferrari,206.0
+2023,6,Lando Norris,McLaren Mercedes,205.0
+2023,7,Carlos Sainz,Ferrari,200.0
+2023,8,George Russell,Mercedes,175.0
+2023,9,Oscar Piastri,McLaren Mercedes,97.0
+2023,10,Lance Stroll,Aston Martin Aramco Mercedes,74.0
+2023,11,Pierre Gasly,Alpine Renault,62.0
+2023,12,Esteban Ocon,Alpine Renault,58.0
+2023,13,Alexander Albon,Williams Mercedes,27.0
+2023,14,Yuki Tsunoda,AlphaTauri Honda RBPT,17.0
+2023,15,Valtteri Bottas,Alfa Romeo Ferrari,10.0
+2023,16,Nico Hulkenberg,Haas Ferrari,9.0
+2023,17,Daniel Ricciardo,AlphaTauri Honda RBPT,6.0
+2023,18,Zhou Guanyu,Alfa Romeo Ferrari,6.0
+2023,19,Kevin Magnussen,Haas Ferrari,3.0
+2023,20,Liam Lawson,AlphaTauri Honda RBPT,2.0
+2023,21,Logan Sargeant,Williams Mercedes,1.0
+2023,22,Nyck De Vries,AlphaTauri Honda RBPT,0.0
+2024,1,Max Verstappen,Red Bull Racing Honda RBPT,437.0
+2024,2,Lando Norris,McLaren Mercedes,374.0
+2024,3,Charles Leclerc,Ferrari,356.0
+2024,4,Oscar Piastri,McLaren Mercedes,292.0
+2024,5,Carlos Sainz,Ferrari,290.0
+2024,6,George Russell,Mercedes,245.0
+2024,7,Lewis Hamilton,Mercedes,223.0
+2024,8,Sergio Perez,Red Bull Racing Honda RBPT,152.0
+2024,9,Fernando Alonso,Aston Martin Aramco Mercedes,70.0
+2024,10,Pierre Gasly,Alpine Renault,42.0
+2024,11,Nico Hulkenberg,Haas Ferrari,41.0
+2024,12,Yuki Tsunoda,RB Honda RBPT,30.0
+2024,13,Lance Stroll,Aston Martin Aramco Mercedes,24.0
+2024,14,Esteban Ocon,Alpine Renault,23.0
+2024,15,Kevin Magnussen,Haas Ferrari,16.0
+2024,16,Alexander Albon,Williams Mercedes,12.0
+2024,17,Daniel Ricciardo,RB Honda RBPT,12.0
+2024,18,Oliver Bearman,Haas Ferrari,7.0
+2024,19,Franco Colapinto,Williams Mercedes,5.0
+2024,20,Zhou Guanyu,Kick Sauber Ferrari,4.0
+2024,21,Liam Lawson,RB Honda RBPT,4.0
+2024,22,Valtteri Bottas,Kick Sauber Ferrari,0.0
+2024,23,Logan Sargeant,Williams Mercedes,0.0
+2024,24,Jack Doohan,Alpine Renault,0.0
+2025,1,Lando Norris,McLaren,423.0
+2025,2,Max Verstappen,Red Bull Racing,421.0
+2025,3,Oscar Piastri,McLaren,410.0
+2025,4,George Russell,Mercedes,319.0
+2025,5,Charles Leclerc,Ferrari,242.0
+2025,6,Lewis Hamilton,Ferrari,156.0
+2025,7,Kimi Antonelli,Mercedes,150.0
+2025,8,Alexander Albon,Williams,73.0
+2025,9,Carlos Sainz,Williams,64.0
+2025,10,Fernando Alonso,Aston Martin,56.0
+2025,11,Nico Hulkenberg,Kick Sauber,51.0
+2025,12,Isack Hadjar,Racing Bulls,51.0
+2025,13,Oliver Bearman,Haas F1 Team,41.0
+2025,14,Liam Lawson,Racing Bulls,38.0
+2025,15,Esteban Ocon,Haas F1 Team,38.0
+2025,16,Lance Stroll,Aston Martin,33.0
+2025,17,Yuki Tsunoda,Red Bull Racing,33.0
+2025,18,Pierre Gasly,Alpine,22.0
+2025,19,Gabriel Bortoleto,Kick Sauber,19.0
+2025,20,Franco Colapinto,Alpine,0.0
+2025,21,Jack Doohan,Alpine,0.0
+2026,1,Kimi Antonelli,Mercedes,442.0
+2026,2,Max Verstappen,Red Bull Racing,341.0
+2026,3,George Russell,Mercedes,294.0
+2026,4,Lando Norris,McLaren,284.0
+2026,5,Lewis Hamilton,Ferrari,283.0
+2026,6,Charles Leclerc,Ferrari,262.0
+2026,7,Oscar Piastri,McLaren,200.0
+2026,8,Isack Hadjar,Red Bull Racing,130.0
+2026,9,Liam Lawson,Racing Bulls,91.0
+2026,10,Pierre Gasly,Alpine,54.0
+2026,11,Arvid Lindblad,Racing Bulls,38.0
+2026,12,Franco Colapinto,Alpine,35.0
+2026,13,Oliver Bearman,Haas F1 Team,24.0
+2026,14,Gabriel Bortoleto,Audi,15.0
+2026,15,Nico Hulkenberg,Audi,14.0
+2026,16,Carlos Sainz,Williams,11.0
+2026,17,Esteban Ocon,Haas F1 Team,7.0
+2026,18,Fernando Alonso,Aston Martin,7.0
+2026,19,Alexander Albon,Williams,5.0
+2026,20,Yuki Tsunoda,Racing Bulls,1.0
+2026,21,Ryo Hirakawa,Haas F1 Team,1.0
+2026,22,Lance Stroll,Aston Martin,0.0
+2026,23,Valtteri Bottas,Cadillac,0.0
+2026,24,Sergio Perez,Cadillac,0.0
+2026,25,Rafael Camara,Haas F1 Team,0.0
